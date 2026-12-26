@@ -1,0 +1,37 @@
+---
+description: 独立工具、目录归类与本机全自动导航规范
+alwaysApply: true
+---
+
+# 独立工具与目录归类
+
+- 开始工作时先阅读 `ToolMap/ToolMap.md`；需要精确字段时读取 `ToolMap/ToolMap.json`，据此定位目标工具，避免无关扫描。
+- 每个工具位于 Assets 下自己的独立文件夹，自带网页、代码、样式、依赖声明、启动入口、README 与测试。
+- 工具业务运行只使用自身目录的项目文件和声明的第三方环境；禁止导入兄弟工具或父目录公共实现，不依赖父目录 node_modules 或其他工具缓存。
+- 单独复制工具目录后应可按自身 README 运行；修改一个工具不要求另一个工具同时改变或启动。
+- 导航可根据 ToolMap 的公开入口启动独立子进程或打开 HTML，但不得导入工具内部模块；工具不反向依赖导航的实现或运行状态。
+- 例如 Bundle 的服务、样式与 Python 解析器均在自己的目录，导航关闭后已打开的 Bundle 必须继续独立运行。
+- 各工具独立管理配置、端口、临时文件与输出。其他工具结果仅通过用户主动导入的公开文件交换。
+
+## 文件归类
+
+- Assets 放各独立工具和 development 维护目录；根目录不散放工具目录。
+- ToolMap 放唯一索引源、生成的 Markdown 与 HTML；不散放副本。
+- Assets/development 放项目级 npm 配置、依赖、生成器、本机导航启动器与统一测试；其 artifacts 放项目级测试截图。
+- 根目录只保留 Assets、ToolMap、.cursor、README.md、AGENTS.md、.gitignore 与一键导航入口。
+- 项目命令统一用 `npm --prefix Assets/development ...`，各工具仍提供自身目录内的等价命令。
+
+## 单一索引与自动启动
+
+- `ToolMap/ToolMap.json` 是唯一人工维护源；`ToolMap/ToolMap.md` 与 `ToolMap/index.html` 由它生成，禁止直接编辑生成内容。
+- 登记稳定工具 ID、名称、简介、类别、目录、入口、脚本、运行条件、输入输出及功能名称、作用、位置与实现路径。
+- directory 相对项目根目录，如 Assets/Unity-Bundle分析工具；entry、sources 与 automation.entry 相对工具目录，使用 `/`，不写机器绝对路径。
+- 本机服务工具必须登记 automation 的 runtime=node 和 entry；只允许执行本工具目录内已登记的 Node 脚本。
+- 自动启动通过根目录 `打开工具导航.cmd` 提供的 127.0.0.1 导航运行，点击直接启动，不增加下载/确认步骤弹窗。
+- 启动接口仅接收工具 ID、功能 ID 等受限参数；拒绝任意命令和路径。校验 Host、同源 Origin、随机凭据、请求方法及大小，不开放跨站访问。
+- Node 子进程通过 IPC 报告 tool-ready URL 或 tool-error，然后断开 IPC；各工具自己的 CLI 仍可不带 IPC 独立运行。
+- 导航与工具各自按页面生命周期退出并释放端口；不能因导航关闭而杀死仍在使用的工具，也不能终止别的占用程序。
+- 直接双击 HTML 的离线模式必须可查看，且不请求本机启动接口或外网；仅本机 HTTP 导航模式可进行同源启动请求。不得虚称纯 HTML 能执行本机程序。
+- 工具、入口或自动启动条件变化时同步更新索引；修改模板/代码后执行 `npm --prefix Assets/development run toolmap:build`。
+- 交付前执行 `npm --prefix Assets/development run toolmap:check`、`npm --prefix Assets/development test`；界面/入口变更执行 `npm --prefix Assets/development run test:browser`。
+- 原始用户 XML、Bundle 保持只读。

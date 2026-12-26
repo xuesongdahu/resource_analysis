@@ -1,0 +1,2 @@
+# Pinned parser for reproducible uploads; no image decoding or thumbnail generation.
+UnityPy==1.25.4

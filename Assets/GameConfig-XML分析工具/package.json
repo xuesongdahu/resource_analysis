@@ -1,0 +1,12 @@
+{
+  "name": "gameconfig-xml-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent offline GameConfig XML filtering and size analysis tool.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test core.test.cjs",
+    "test:browser": "node --test browser.test.cjs"
+  },
+  "devDependencies": { "playwright": "^1.66.1" }
+}

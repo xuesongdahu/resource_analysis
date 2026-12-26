@@ -1,0 +1,19 @@
+{
+  "name": "package-analysis-tools",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Workspace commands for two independently runnable analysis tools.",
+  "scripts": {
+    "start:navigation": "node scripts/navigation-server.cjs",
+    "start": "npm run start:navigation",
+    "start:xml": "npm --prefix ../GameConfig-XML分析工具 start",
+    "start:bundle": "npm --prefix ../Unity-Bundle分析工具 start",
+    "toolmap:build": "node scripts/build-toolmap.cjs",
+    "toolmap:check": "node scripts/build-toolmap.cjs --check",
+    "setup:browser": "npm --prefix ../GameConfig-XML分析工具 ci --ignore-scripts --no-audit --no-fund && npm --prefix ../Unity-Bundle分析工具 ci --ignore-scripts --no-audit --no-fund",
+    "test:toolmap": "node --test scripts/toolmap.test.cjs scripts/launcher-shortcut.test.cjs scripts/navigation-server.test.cjs scripts/native-launcher.test.cjs",
+    "test": "npm run toolmap:check && npm run test:toolmap && npm --prefix ../GameConfig-XML分析工具 test && npm --prefix ../Unity-Bundle分析工具 test",
+    "test:browser": "node --test scripts/toolmap-browser.test.cjs scripts/toolmap-native-browser.test.cjs && npm --prefix ../GameConfig-XML分析工具 run test:browser && npm --prefix ../Unity-Bundle分析工具 run test:browser"
+  },
+  "devDependencies": { "playwright": "^1.66.1" }
+}

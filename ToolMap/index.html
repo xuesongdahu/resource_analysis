@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<!-- 自动生成：请修改 ToolMap/ToolMap.json 或 Assets/development/scripts/toolmap.template.html 后在项目根目录运行 npm --prefix Assets/development run toolmap:build。 -->
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="点击打开工具即可自动启动并进入工具页面；各工具独立运行，用完关闭页面自动释放端口。">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232563eb'/%3E%3Cpath d='M10 10h8v8h-8zm12 0h8v8h-8zM10 22h8v8h-8zm12 0h8v8h-8z' fill='white'/%3E%3C/svg%3E">
+  <title>包体分析工具导航</title>
+  <style>
+    :root{color-scheme:light;--blue:#2563eb;--ink:#17243b;--muted:#607089;--line:#e2e8f0;--bg:#f5f7fb}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.65}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit}button,a,input,select{ -webkit-tap-highlight-color:transparent}button{cursor:pointer}
+    :focus-visible{outline:3px solid #93b4ff;outline-offset:3px}[hidden]{display:none!important}code{font-family:Consolas,"Microsoft YaHei",monospace;overflow-wrap:anywhere;word-break:break-word}p,h1,h2,h3{margin:0}ul,ol{padding-left:21px}li+li{margin-top:5px}
+    .topbar{height:72px;border-bottom:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(24px,calc((100vw - 1200px)/2));gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:700;color:var(--ink)}.brand-mark{background:var(--blue);color:white;width:34px;height:34px;display:grid;place-items:center;border-radius:9px}.brand-mark svg{width:20px;height:20px}.top-links{display:flex;gap:22px;font-size:13px}
+    main{max-width:1248px;margin:0 auto;padding:46px 24px}.eyebrow{font-size:11px;color:var(--blue);letter-spacing:1.8px;font-weight:700}h1{font-size:32px;letter-spacing:-.5px;line-height:1.35;margin:9px 0 12px}.lead{color:var(--muted);max-width:760px;font-size:15px}.heading{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:30px}.total{flex-shrink:0;padding:14px 22px;border:1px solid var(--line);border-radius:12px;background:#fff;display:flex;gap:24px}.total div{display:flex;align-items:baseline;gap:7px;color:var(--muted);font-size:12px}.total strong{font-size:26px;color:var(--ink)}
+    .find-panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px;margin-bottom:14px}.find-row{display:grid;grid-template-columns:minmax(200px,1fr) 170px 190px auto;gap:14px;align-items:end}.field{display:flex;flex-direction:column;gap:7px}.field label{font-size:12px;font-weight:600}.field input,.field select{width:100%;border:1px solid #ccd6e4;border-radius:7px;height:42px;background:#fff;color:var(--ink);padding:0 12px}.search{position:relative}.search input{padding-left:37px;padding-right:38px}.search svg{position:absolute;left:12px;top:12px;width:18px;height:18px;color:#8492a6;pointer-events:none}.search kbd{position:absolute;right:12px;top:10px;color:#8b98aa;border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:12px}.clear{height:42px;background:#fff;border:1px solid #ccd6e4;color:var(--muted);border-radius:7px;padding:0 15px}.clear:hover{background:#f8fafc}.results-line{display:flex;justify-content:space-between;gap:20px;margin:14px 2px 20px;font-size:12px;color:var(--muted)}
+    .tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}.tool-card{background:#fff;border:1px solid var(--line);border-radius:15px;padding:26px;min-width:0;box-shadow:0 3px 10px #18335103}.card-heading{display:flex;gap:14px;align-items:center}.tool-number{height:44px;width:44px;flex-shrink:0;display:grid;place-items:center;background:#eff5ff;color:var(--blue);font-size:15px;border:1px solid #dce8ff;border-radius:11px;font-weight:700}.badges{display:flex;flex-wrap:wrap;gap:9px;color:var(--muted);font-size:11px;margin-bottom:3px}.mode-badge{color:#187364}h2{font-size:20px;font-weight:650}.summary{color:var(--muted);margin:16px 0 12px;min-height:48px}.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}.tags span{background:#f4f6f9;border-radius:4px;font-size:11px;padding:2px 7px;color:#586780}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px}.button{border-radius:7px;padding:9px 13px;font-weight:600;font-size:12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;white-space:nowrap}.button:hover{text-decoration:none;filter:brightness(.97)}.primary{background:var(--blue);color:#fff}.secondary{background:#fff;border-color:#cfd9e7;color:var(--ink)}.doc-link{font-size:12px;padding:7px 2px}.service-hint{font-size:12px;color:var(--muted);margin:13px 0 17px;line-height:1.8}.path-box{background:#f8fafc;border:1px solid #edf0f5;border-radius:8px;display:grid;grid-template-columns:65px minmax(0,1fr);gap:8px 10px;padding:13px;font-size:12px}.label{color:var(--muted)}
+    details summary{cursor:pointer;color:var(--muted);font-size:12px}details summary:hover{color:var(--blue)}.launch-details{margin:14px 0 18px}.launch-details ol,.launch-details ul{font-size:12px;color:var(--muted)}.command-row{display:flex;flex-wrap:wrap;align-items:center;gap:9px;background:#f6f8fc;border-radius:7px;padding:12px;font-size:11px}.command-row code{flex:1;min-width:150px;user-select:all}.copy-button{border:1px solid #ccd6e4;background:#fff;color:var(--blue);border-radius:5px;font-size:11px;padding:5px 8px}.small{font-size:11px;color:var(--muted);margin-top:9px}.io{border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:18px}.io h3{font-size:11px;font-weight:600;color:#8390a3}.io ul{margin:7px 0 18px;font-size:12px;padding-left:16px;color:var(--muted)}.section-label{border-top:1px solid var(--line);padding-top:18px;font-size:13px;font-weight:650;display:flex;justify-content:space-between}.section-label span{font-weight:400;color:#8492a6;font-size:11px}.feature{padding:17px 0;border-bottom:1px solid #edf1f7}.feature:last-child{border-bottom:0;padding-bottom:0}.feature-link{font-size:13px;font-weight:600;display:flex;justify-content:space-between;gap:12px}.feature-link span{color:#91a3be}.feature p{font-size:12px;color:var(--muted);margin:6px 0}.feature-location{font-size:11px;color:#7b889c}.source-details{margin-top:7px}.source-details summary{font-size:11px}.source-details code{display:block;font-size:11px;padding:5px 9px;background:#f7f9fc;color:#54627a;margin-top:4px;border-radius:4px}
+    .empty{padding:60px 20px;background:#fff;border:1px dashed #cad5e4;border-radius:14px;text-align:center}.empty h2{font-size:20px;margin-bottom:10px}.empty p{color:var(--muted);margin-bottom:20px}.notes{border:1px solid var(--line);border-radius:12px;padding:19px 22px;margin-top:26px;background:#eef4ff70;display:flex;gap:12px;align-items:start;font-size:12px;color:#5d708c}.notes strong{color:#354e73;flex-shrink:0}.footer{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px;color:#8190a4}.footer a{margin-left:12px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#17243b;color:#fff;padding:12px 20px;border-radius:8px;max-width:calc(100vw - 32px);z-index:5;box-shadow:0 5px 20px #17243b33}
+    @media(max-width:950px){.heading{align-items:start}.total{gap:14px;padding:12px 16px}.find-row{grid-template-columns:minmax(180px,1fr) 140px 165px}.clear{grid-column:1/-1;height:34px;justify-self:end}.tool-card{padding:22px}h2{font-size:18px}.actions{gap:7px}.button{padding:8px 10px}}
+    @media(max-width:730px){.topbar{padding:0 18px;height:64px}.top-links{gap:13px;font-size:12px}.brand{font-size:14px}.brand-mark{width:30px;height:30px}main{padding:28px 16px}.heading{display:block;margin-bottom:22px}h1{font-size:27px}.lead{font-size:13px}.total{margin-top:20px;display:inline-flex;padding:8px 16px;gap:26px}.total strong{font-size:22px}.find-panel{padding:16px}.find-row{grid-template-columns:1fr 1fr;gap:12px}.query-field{grid-column:1/-1}.clear{grid-column:1/-1}.results-line{font-size:11px;gap:10px}.results-line .secondary-note{display:none}.tool-grid{grid-template-columns:1fr;gap:18px}.tool-card{padding:21px}.summary{min-height:0}.notes{display:block}.notes strong{display:block;margin-bottom:6px}.footer{font-size:11px}.path-box{grid-template-columns:60px minmax(0,1fr)}.search kbd{display:none}}
+    .native-nav .shortcut-button,.native-nav [data-service]{display:none}.native-nav .service-hint{display:none}.launch-mode{padding:12px 16px;border-radius:8px;background:#eaf2ff;border:1px solid #d7e5ff;color:#506d9b;font-size:12px;margin-bottom:20px}.native-nav [data-launching="true"] [data-entry]{opacity:.65;pointer-events:none}
+    @media(prefers-reduced-motion:no-preference){.button,.clear{transition:background .15s,filter .15s}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="./index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>包体分析工具</a><nav class="top-links" aria-label="索引文件"><a href="./ToolMap.md">ToolMap 索引</a><a href="../README.md">项目说明</a></nav></header>
+  <main>
+    <section class="heading"><div><div class="eyebrow">LOCAL TOOL DIRECTORY</div><h1>包体分析工具导航</h1><p class="lead">点击打开工具即可自动启动并进入工具页面；各工具独立运行，用完关闭页面自动释放端口。</p></div><div class="total" aria-label="项目工具总数"><div><strong>2</strong>独立工具</div><div><strong>10</strong>功能入口</div></div></section>
+    <section class="find-panel" aria-label="查找工具"><div class="find-row"><div class="field query-field"><label for="tool-query">搜索工具、功能或路径</label><div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="tool-query" type="search" placeholder="例如：Bundle 资源明细、IsDLC、重复纹理" autocomplete="off"><kbd>/</kbd></div></div><div class="field"><label for="tool-category">工具类别</label><select id="tool-category"><option value="">全部类别</option><option value="清单分析">清单分析</option><option value="资源分析">资源分析</option></select></div><div class="field"><label for="tool-mode">新文件处理方式</label><select id="tool-mode"><option value="">全部运行方式</option><option value="offline">浏览器内处理</option><option value="local-service">本机服务解析</option></select></div><button class="clear" id="clear-filters" type="button">重置筛选</button></div></section>
+    <div class="results-line"><span id="result-summary" role="status" aria-live="polite">显示 2 / 2 个工具 · 10 项功能</span><span class="secondary-note">页面与工具索引来自同一份 ToolMap.json</span></div>
+    <noscript><p>导航链接可直接使用；启用 JavaScript 后可搜索、筛选和复制命令。</p></noscript>
+    <div class="tool-grid" id="tools"><article class="tool-card" id="gameconfig-xml" data-mode="offline" data-category="清单分析" data-search="gameconfig-xml GameConfig XML 分析工具 清单分析 筛选打包文件清单，按 Name 查找资源、按 FileSize 排序、按 IsDLC 区分下载资源，并导出结果。 Assets/GameConfig-XML分析工具 GameConfig XML Name FileSize IsDLC DLC manifest CSV GameConfig.xml 粘贴的 XML 清单 全部筛选结果 CSV XML 名称与 IsDLC 筛选 按 Name 包含、精确等方式匹配，组合 IsDLC、文件类型和体积范围缩小结果。 筛选条件 app.js core.js XML 资源明细与 FileSize 排序 按实际字节数升降序排列，分页查看资源，点击名称查看详情和已有元数据。 资源文件列表 → 排序 / 点击名称 app.js core.js XML 筛选结果导出 导出所有匹配记录的 CSV，不限于当前页，保留原始 FileSize 字节数。 页面顶部 → 导出结果 app.js core.js" data-features="3">
+    <div class="card-heading"><span class="tool-number">01</span><div><div class="badges"><span>清单分析</span><span class="mode-badge">浏览器内处理</span></div><h2>GameConfig XML 分析工具</h2></div></div>
+    <p class="summary">筛选打包文件清单，按 Name 查找资源、按 FileSize 排序、按 IsDLC 区分下载资源，并导出结果。</p>
+    <div class="tags"><span>GameConfig</span><span>XML</span><span>Name</span><span>FileSize</span><span>IsDLC</span><span>DLC</span></div>
+    <div class="actions"><a class="button primary" data-entry href="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html" title="在本机导航中直接自动打开工具">打开工具<span aria-hidden="true"> ↗</span></a><button class="button secondary shortcut-button" type="button" data-launcher="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/%E5%90%AF%E5%8A%A8XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7.cmd" data-shortcut-name="gameconfig-xml-启动快捷方式.cmd">下载启动快捷方式</button><a class="button secondary" data-service href="http://127.0.0.1:8765/index.html">打开本机服务</a><a class="doc-link" href="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/README.md">使用说明 ↗</a></div>
+    <p class="service-hint">打开工具即可导入 XML；也可下载快捷方式，保存到桌面后双击打开。浏览器不能直接运行本机脚本；项目移动后需重新下载快捷方式。</p>
+    <div class="path-box"><span class="label">工具目录</span><code>Assets/GameConfig-XML分析工具/</code><span class="label">启动脚本</span><code>Assets/GameConfig-XML分析工具/启动XML分析工具.cmd</code></div>
+    <details class="launch-details"><summary>启动步骤与运行条件</summary><ol><li>通过根目录一键入口打开本机导航，点击打开工具即可自动打开 XML 网页；也可独立双击工具目录的启动脚本或 index.html。</li><li>拖入 XML、选择文件或粘贴内容。</li><li>组合名称、大小、IsDLC 等条件后查看或导出。</li></ol><ul><li>现代浏览器；离线使用无需安装 Node.js 或 Python。</li><li>可选本机服务需要 Node.js 18+，在工具目录运行 npm start。</li></ul><div class="command-row"><code>&amp; &#39;.\Assets\GameConfig-XML分析工具\启动XML分析工具.cmd&#39;</code><button class="copy-button" type="button">复制启动命令</button></div><p class="small">在项目根目录打开 PowerShell 后运行；也可在资源管理器中直接双击启动脚本。</p></details>
+    <div class="io"><div><h3>输入</h3><ul><li>GameConfig.xml</li><li>粘贴的 XML 清单</li></ul></div><div><h3>输出</h3><ul><li>全部筛选结果 CSV</li></ul></div></div>
+    <section class="feature-list" aria-label="GameConfig XML 分析工具功能索引"><div class="section-label">功能索引 <span>3 项</span></div><div class="feature"><a class="feature-link" data-feature-id="filter" href="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#filter-title">XML 名称与 IsDLC 筛选 <span aria-hidden="true">↗</span></a><p>按 Name 包含、精确等方式匹配，组合 IsDLC、文件类型和体积范围缩小结果。</p><span class="feature-location">页面位置：筛选条件</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/GameConfig-XML分析工具/index.html#filter-title</code><code>Assets/GameConfig-XML分析工具/app.js</code><code>Assets/GameConfig-XML分析工具/core.js</code></details></div><div class="feature"><a class="feature-link" data-feature-id="resources" href="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#results-title">XML 资源明细与 FileSize 排序 <span aria-hidden="true">↗</span></a><p>按实际字节数升降序排列，分页查看资源，点击名称查看详情和已有元数据。</p><span class="feature-location">页面位置：资源文件列表 → 排序 / 点击名称</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/GameConfig-XML分析工具/index.html#results-title</code><code>Assets/GameConfig-XML分析工具/app.js</code><code>Assets/GameConfig-XML分析工具/core.js</code></details></div><div class="feature"><a class="feature-link" data-feature-id="export" href="../Assets/GameConfig-XML%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#export-button">XML 筛选结果导出 <span aria-hidden="true">↗</span></a><p>导出所有匹配记录的 CSV，不限于当前页，保留原始 FileSize 字节数。</p><span class="feature-location">页面位置：页面顶部 → 导出结果</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/GameConfig-XML分析工具/index.html#export-button</code><code>Assets/GameConfig-XML分析工具/app.js</code><code>Assets/GameConfig-XML分析工具/core.js</code></details></div></section>
+  </article>
+<article class="tool-card" id="unity-bundle" data-mode="local-service" data-category="资源分析" data-search="unity-bundle Unity Bundle 分析工具 资源分析 拖入普通 UnityFS Bundle，生成类型占比、资源明细、重复纹理与优化建议，支持筛选和报告导出。 Assets/Unity-Bundle分析工具 Unity Bundle AssetBundle UnityFS Texture2D AudioClip 资源明细 资源占比 重复纹理 优化 JSON CSV 普通未加密 UnityFS Bundle（含无后缀文件） 本工具导出的完整历史 JSON 中文 Markdown 报告 完整 JSON 分析数据 全部或筛选后的资源 CSV Bundle 退出与端口释放 退出本页解析功能，或在最后工具页面关闭约 8 秒后自动结束服务并释放端口；刷新和其他标签页不会被误关闭。 顶部退出工具 / 关闭全部工具标签页 session-lifecycle.cjs bundle-app.js bundle-api.cjs server.cjs startup.cjs Bundle 拖入解析与报告生成 通过本机 Node.js / Python 服务读取普通 UnityFS Bundle，重新生成当前文件报告。 启动本机服务 → 导入 Bundle / 拖入文件 server.cjs startup.cjs bundle-api.cjs analysis/analyze_uploaded_bundle.py analysis/inspect_bundle.py Bundle 资源占比 区分磁盘体积与解压体积，按资源类型统计占比并查看最大资源。占比不代表下载占比或运行时内存。 分析概览 bundle-app.js bundle-core.js Bundle 资源明细 按名称、路径、对象 ID、类型、格式、大小与重复状态筛选；排序、查看详情并导出匹配 CSV。 资源明细 bundle-app.js bundle-core.js Bundle 重复纹理 查看编码内容相同的纹理组、源路径与额外负载；替换前仍需核对引用及导入设置。 重复纹理 bundle-app.js bundle-core.js analysis/analyze_uploaded_bundle.py Bundle 原因与优化建议 结合当前文件的纹理、音频与其他资源数据给出原因和优先建议，估算预算需重新打包验证。 优化建议 bundle-core.js bundle-app.js Bundle 报告导出与历史查看 导出 Markdown、JSON、CSV；导入历史 JSON 后离线筛选，无需重新解析 Bundle。 顶部导出报告 / 拖入区导入历史 JSON bundle-app.js bundle-core.js" data-features="7">
+    <div class="card-heading"><span class="tool-number">02</span><div><div class="badges"><span>资源分析</span><span class="mode-badge">新 Bundle 需本机服务</span></div><h2>Unity Bundle 分析工具</h2></div></div>
+    <p class="summary">拖入普通 UnityFS Bundle，生成类型占比、资源明细、重复纹理与优化建议，支持筛选和报告导出。</p>
+    <div class="tags"><span>Unity</span><span>Bundle</span><span>AssetBundle</span><span>UnityFS</span><span>Texture2D</span><span>AudioClip</span></div>
+    <div class="actions"><a class="button primary" data-entry href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html" title="在本机导航中直接自动打开工具">打开工具<span aria-hidden="true"> ↗</span></a><button class="button secondary shortcut-button" type="button" data-launcher="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/%E5%90%AF%E5%8A%A8Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7.cmd" data-shortcut-name="unity-bundle-启动快捷方式.cmd">下载启动快捷方式</button><a class="button secondary" data-service href="http://127.0.0.1:8766/index.html">打开本机服务</a><a class="doc-link" data-offline href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html">仅离线查看</a><a class="doc-link" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/README.md">使用说明 ↗</a></div>
+    <p class="service-hint">全自动启动请通过根目录一键入口打开本机导航，点击工具即可；本页是离线导航，仍可选择仅离线查看或使用独立启动脚本。浏览器不能直接运行本机脚本；项目移动后需重新下载快捷方式。</p>
+    <div class="path-box"><span class="label">工具目录</span><code>Assets/Unity-Bundle分析工具/</code><span class="label">启动脚本</span><code>Assets/Unity-Bundle分析工具/启动Bundle分析工具.cmd</code></div>
+    <details class="launch-details"><summary>启动步骤与运行条件</summary><ol><li>通过根目录一键入口打开本机导航，直接点击打开工具；服务自动启动或复用并进入解析页面，无需下载脚本或确认弹窗。</li><li>在自动打开的实际本机网址拖入 Bundle；使用时保留服务窗口，地址以窗口显示为准。</li><li>需要保留结果先导出完整 JSON；用完点击顶部退出工具，或关闭所有工具页面，服务会自动释放端口。</li></ol><ul><li>离线查看内置报告与历史 JSON 只需现代浏览器。</li><li>解析新 Bundle 需要 Node.js 18+ 和 uv，或配置 BUNDLE_PYTHON 并安装 analysis/requirements.txt 中的依赖。</li><li>首次解析可能下载 Python 与依赖；Bundle 内容仅传给本机服务。</li><li>最后工具页面关闭约 8 秒后自动释放端口；启动后 2 分钟未打开页面也会退出。</li></ul><div class="command-row"><code>&amp; &#39;.\Assets\Unity-Bundle分析工具\启动Bundle分析工具.cmd&#39;</code><button class="copy-button" type="button">复制启动命令</button></div><p class="small">在项目根目录打开 PowerShell 后运行；也可在资源管理器中直接双击启动脚本。</p></details>
+    <div class="io"><div><h3>输入</h3><ul><li>普通未加密 UnityFS Bundle（含无后缀文件）</li><li>本工具导出的完整历史 JSON</li></ul></div><div><h3>输出</h3><ul><li>中文 Markdown 报告</li><li>完整 JSON 分析数据</li><li>全部或筛选后的资源 CSV</li></ul></div></div>
+    <section class="feature-list" aria-label="Unity Bundle 分析工具功能索引"><div class="section-label">功能索引 <span>7 项</span></div><div class="feature"><a class="feature-link" data-feature-id="lifecycle" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#overview">Bundle 退出与端口释放 <span aria-hidden="true">↗</span></a><p>退出本页解析功能，或在最后工具页面关闭约 8 秒后自动结束服务并释放端口；刷新和其他标签页不会被误关闭。</p><span class="feature-location">页面位置：顶部退出工具 / 关闭全部工具标签页</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#overview</code><code>Assets/Unity-Bundle分析工具/session-lifecycle.cjs</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code><code>Assets/Unity-Bundle分析工具/bundle-api.cjs</code><code>Assets/Unity-Bundle分析工具/server.cjs</code><code>Assets/Unity-Bundle分析工具/startup.cjs</code></details></div><div class="feature"><a class="feature-link" data-feature-id="analysis" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#overview">Bundle 拖入解析与报告生成 <span aria-hidden="true">↗</span></a><p>通过本机 Node.js / Python 服务读取普通 UnityFS Bundle，重新生成当前文件报告。</p><span class="feature-location">页面位置：启动本机服务 → 导入 Bundle / 拖入文件</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#overview</code><code>Assets/Unity-Bundle分析工具/server.cjs</code><code>Assets/Unity-Bundle分析工具/startup.cjs</code><code>Assets/Unity-Bundle分析工具/bundle-api.cjs</code><code>Assets/Unity-Bundle分析工具/analysis/analyze_uploaded_bundle.py</code><code>Assets/Unity-Bundle分析工具/analysis/inspect_bundle.py</code></details></div><div class="feature"><a class="feature-link" data-feature-id="overview" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#overview">Bundle 资源占比 <span aria-hidden="true">↗</span></a><p>区分磁盘体积与解压体积，按资源类型统计占比并查看最大资源。占比不代表下载占比或运行时内存。</p><span class="feature-location">页面位置：分析概览</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#overview</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code><code>Assets/Unity-Bundle分析工具/bundle-core.js</code></details></div><div class="feature"><a class="feature-link" data-feature-id="resources" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#resources">Bundle 资源明细 <span aria-hidden="true">↗</span></a><p>按名称、路径、对象 ID、类型、格式、大小与重复状态筛选；排序、查看详情并导出匹配 CSV。</p><span class="feature-location">页面位置：资源明细</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#resources</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code><code>Assets/Unity-Bundle分析工具/bundle-core.js</code></details></div><div class="feature"><a class="feature-link" data-feature-id="duplicates" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#duplicates">Bundle 重复纹理 <span aria-hidden="true">↗</span></a><p>查看编码内容相同的纹理组、源路径与额外负载；替换前仍需核对引用及导入设置。</p><span class="feature-location">页面位置：重复纹理</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#duplicates</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code><code>Assets/Unity-Bundle分析工具/bundle-core.js</code><code>Assets/Unity-Bundle分析工具/analysis/analyze_uploaded_bundle.py</code></details></div><div class="feature"><a class="feature-link" data-feature-id="advice" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#advice">Bundle 原因与优化建议 <span aria-hidden="true">↗</span></a><p>结合当前文件的纹理、音频与其他资源数据给出原因和优先建议，估算预算需重新打包验证。</p><span class="feature-location">页面位置：优化建议</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#advice</code><code>Assets/Unity-Bundle分析工具/bundle-core.js</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code></details></div><div class="feature"><a class="feature-link" data-feature-id="export" href="../Assets/Unity-Bundle%E5%88%86%E6%9E%90%E5%B7%A5%E5%85%B7/index.html#overview">Bundle 报告导出与历史查看 <span aria-hidden="true">↗</span></a><p>导出 Markdown、JSON、CSV；导入历史 JSON 后离线筛选，无需重新解析 Bundle。</p><span class="feature-location">页面位置：顶部导出报告 / 拖入区导入历史 JSON</span><details class="source-details"><summary>查看页面与实现路径</summary><code>Assets/Unity-Bundle分析工具/index.html#overview</code><code>Assets/Unity-Bundle分析工具/bundle-app.js</code><code>Assets/Unity-Bundle分析工具/bundle-core.js</code></details></div></section>
+  </article></div>
+    <section class="empty" id="no-results" hidden><h2>没有找到匹配的工具</h2><p>可尝试资源名称、功能名或文件路径，也可清除筛选。</p><button class="clear" id="empty-reset" type="button">显示全部工具</button></section>
+    <aside class="launch-mode" id="launch-mode">当前为离线导航。使用根目录「打开工具导航.cmd」进入全自动模式，之后点击工具即可启动，无需下载脚本。</aside>
+    <aside class="notes"><strong>自动启动</strong><p>通过根目录一键入口打开本机导航后，「打开工具」直接启动并打开工具，不显示启动步骤弹窗。导航和 Bundle 服务在最后页面关闭后自动释放端口；各工具仍可脱离导航独立使用。直接双击 HTML 的离线模式不能自动执行本机程序，可使用工具自身启动脚本。</p></aside>
+    <footer class="footer"><span>各工具独立目录 · 本机处理 · 原始文件只读</span><span>维护：修改 ToolMap/ToolMap.json → npm --prefix Assets/development run toolmap:build<a href="./ToolMap.json">索引数据 ↗</a></span></footer>
+  </main>
+  <div id="nav-toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <script>
+    /* Embedded into the generated offline navigation; no external runtime dependency. */
+(function (root, factory) {
+  const api = factory();
+  if (typeof module === "object" && module.exports) module.exports = api;
+  else root.ToolMapShortcuts = api;
+})(typeof globalThis !== "undefined" ? globalThis : this, function () {
+  "use strict";
+  function launcherPath(value) {
+    const url = new URL(value);
+    if (url.protocol !== "file:" || url.hostname || url.search || url.hash) throw new Error("请从本地磁盘打开 ToolMap/index.html 后下载启动快捷方式。");
+    const decoded = decodeURIComponent(url.pathname);
+    if (!/^\/[a-zA-Z]:\//.test(decoded)) throw new Error("Windows 启动快捷方式需要本地磁盘路径。");
+    const target = decoded.slice(1).replace(/\//g, "\\");
+    if (/[\x00-\x1f\x7f"<>|?*]/.test(target) || target.slice(2).includes(":") || !/\.cmd$/i.test(target) || target.length > 7000) throw new Error("启动脚本路径无效，无法生成快捷方式。");
+    if (target.split("\\").slice(1).some(part => !part || part === "." || part === "..")) throw new Error("启动脚本必须使用完整的规范路径。");
+    return target;
+  }
+  function createShortcut(value) {
+    // Percent is doubled for literal batch paths; delayed expansion is disabled for '!'.
+    // The final batch is invoked without CALL to avoid a second expansion of the path.
+    const target = launcherPath(value).replace(/%/g, "%%");
+    return [
+      "@echo off", "chcp 65001 >nul", "setlocal DisableDelayedExpansion",
+      `if not exist "${target}" (`,
+      "  echo The tool was moved or removed. Download a new shortcut from ToolMap.",
+      "  pause", "  exit /b 1", ")",
+      `"${target}"`, ""
+    ].join("\r\n");
+  }
+  return {launcherPath, createShortcut};
+});
+
+    (() => {
+      "use strict";
+      const cards = [...document.querySelectorAll(".tool-card")];
+      const query = document.getElementById("tool-query"), category = document.getElementById("tool-category"), mode = document.getElementById("tool-mode");
+      const normalize = value => value.normalize("NFKC").toLocaleLowerCase();
+      const searches = new Map(cards.map(card => [card, normalize(card.dataset.search)]));
+      function filter() {
+        const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+        let count = 0, features = 0;
+        for (const card of cards) {
+          const visible = words.every(word => searches.get(card).includes(word)) && (!category.value || category.value === card.dataset.category) && (!mode.value || mode.value === card.dataset.mode);
+          card.hidden = !visible;
+          if (visible) { count++; features += Number(card.dataset.features); }
+        }
+        document.getElementById("result-summary").textContent = `显示 ${count} / ${cards.length} 个工具 · ${features} 项功能`;
+        document.getElementById("no-results").hidden = count > 0;
+      }
+      function reset() { query.value = category.value = mode.value = ""; filter(); }
+      query.addEventListener("input", filter); category.addEventListener("change", filter); mode.addEventListener("change", filter);
+      document.getElementById("clear-filters").onclick = reset;
+      document.getElementById("empty-reset").onclick = reset;
+      let timer;
+      function notify(message) {
+        const toast=document.getElementById("nav-toast");
+        toast.textContent=message; clearTimeout(timer); toast.hidden=false;
+        timer=setTimeout(()=>{toast.hidden=true;},6500);
+      }
+      const nativeToken=document.querySelector('meta[name="toolmap-native-token"]')?.content;
+      let nativeSession;
+      function connectNativeSession() {
+        if(!nativeToken||nativeSession)return;
+        nativeSession=new EventSource("/api/session?token="+encodeURIComponent(nativeToken));
+        nativeSession.onerror=()=>{document.getElementById("launch-mode").textContent="导航连接中断，正在重连；若导航已退出，请重新双击根目录一键入口。";};
+        nativeSession.addEventListener("connected",()=>{document.getElementById("launch-mode").textContent="全自动模式：点击「打开工具」即自动启动并打开；用完关闭页面即可。";});
+      }
+      if(nativeToken){document.documentElement.classList.add("native-nav");connectNativeSession();}
+      window.addEventListener("pagehide",()=>{nativeSession?.close();nativeSession=undefined;});
+      window.addEventListener("pageshow",()=>connectNativeSession());
+      async function launchNative(card,entry) {
+        if(card.dataset.launching==="true")return;
+        const offline=entry.hasAttribute("data-offline");
+        let tab;
+        if(card.dataset.mode==="local-service"&&!offline){tab=window.open("about:blank","_blank");if(tab){tab.opener=null;tab.document.body.textContent="正在自动启动工具，请稍候…";}}
+        card.dataset.launching="true";entry.setAttribute("aria-busy","true");
+        notify("正在自动打开 "+card.querySelector("h2").textContent+"…");
+        try {
+          const response=await fetch("/api/launch",{method:"POST",headers:{"Content-Type":"application/json","X-ToolMap-Token":nativeToken},body:JSON.stringify({toolId:card.id,...(entry.dataset.featureId?{featureId:entry.dataset.featureId}:{}),...(offline?{offline:true}:{})}),signal:AbortSignal.timeout(35000)});
+          const result=await response.json();
+          if(!response.ok||!result.ok)throw new Error(result.error||"启动失败");
+          if(result.url){const url=new URL(result.url);if(url.protocol!=="http:"||url.hostname!=="127.0.0.1")throw new Error("本机工具地址无效");if(tab&&!tab.closed)tab.location.replace(url.href);else if(!tab)location.assign(url.href);}
+          notify("工具已自动打开。");
+        }catch(error){if(tab&&!tab.closed)tab.close();notify("启动失败："+error.message);}
+        finally {delete card.dataset.launching;entry.removeAttribute("aria-busy");}
+      }
+      document.addEventListener("click", async event => {
+        const entry=event.target.closest("[data-entry],.feature-link,[data-offline]");
+        if(entry&&nativeToken){event.preventDefault();launchNative(entry.closest(".tool-card"),entry);return;}
+        if(entry?.hasAttribute("data-entry")&&entry.closest(".tool-card").dataset.mode==="local-service"){
+          event.preventDefault();notify("请用根目录「打开工具导航.cmd」进入全自动导航，之后点击即可启动。当前 HTML 是离线查看模式。");return;
+        }
+        const shortcut=event.target.closest(".shortcut-button");
+        if(shortcut) {
+          try {
+            const source=window.ToolMapShortcuts.createShortcut(new URL(shortcut.dataset.launcher,location.href).href);
+            const url=URL.createObjectURL(new Blob([source],{type:"application/octet-stream"}));
+            const anchor=document.createElement("a");
+            anchor.href=url; anchor.download=shortcut.dataset.shortcutName; document.body.append(anchor); anchor.click(); anchor.remove();
+            setTimeout(()=>URL.revokeObjectURL(url),10000);
+            notify("启动快捷方式已下载，请在下载列表或桌面双击运行；网页不会自动执行脚本。");
+          } catch(error) {notify("无法生成快捷方式："+error.message);}
+          return;
+        }
+        const button = event.target.closest(".copy-button");
+        if (!button) return;
+        try {
+          await navigator.clipboard.writeText(button.closest(".command-row").querySelector("code").textContent);
+          notify("已复制，请在项目根目录的 PowerShell 中运行。");
+        } catch { notify("浏览器未允许复制，请手动选择上方命令文本。"); }
+      });
+      document.addEventListener("keydown", event => {
+        if (event.key === "/" && !event.ctrlKey && !event.altKey && !event.metaKey && !event.target.isContentEditable && !/INPUT|TEXTAREA|SELECT/.test(event.target.tagName)) { event.preventDefault(); query.focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>

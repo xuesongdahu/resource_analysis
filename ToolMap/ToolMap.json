@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "title": "包体分析工具导航",
+  "description": "点击打开工具即可自动启动并进入工具页面；各工具独立运行，用完关闭页面自动释放端口。",
+  "tools": [
+    {
+      "id": "gameconfig-xml",
+      "name": "GameConfig XML 分析工具",
+      "category": "清单分析",
+      "summary": "筛选打包文件清单，按 Name 查找资源、按 FileSize 排序、按 IsDLC 区分下载资源，并导出结果。",
+      "directory": "Assets/GameConfig-XML分析工具",
+      "entry": "index.html",
+      "readme": "README.md",
+      "launcher": "启动XML分析工具.cmd",
+      "keywords": ["GameConfig", "XML", "Name", "FileSize", "IsDLC", "DLC", "manifest", "CSV"],
+      "inputs": ["GameConfig.xml", "粘贴的 XML 清单"],
+      "outputs": ["全部筛选结果 CSV"],
+      "usage": {
+        "mode": "offline",
+        "requirements": ["现代浏览器；离线使用无需安装 Node.js 或 Python。", "可选本机服务需要 Node.js 18+，在工具目录运行 npm start。"],
+        "steps": ["通过根目录一键入口打开本机导航，点击打开工具即可自动打开 XML 网页；也可独立双击工具目录的启动脚本或 index.html。", "拖入 XML、选择文件或粘贴内容。", "组合名称、大小、IsDLC 等条件后查看或导出。"],
+        "serviceUrl": "http://127.0.0.1:8765/index.html"
+      },
+      "features": [
+        {
+          "id": "filter",
+          "name": "XML 名称与 IsDLC 筛选",
+          "purpose": "按 Name 包含、精确等方式匹配，组合 IsDLC、文件类型和体积范围缩小结果。",
+          "location": "筛选条件",
+          "entry": "index.html#filter-title",
+          "sources": ["app.js", "core.js"]
+        },
+        {
+          "id": "resources",
+          "name": "XML 资源明细与 FileSize 排序",
+          "purpose": "按实际字节数升降序排列，分页查看资源，点击名称查看详情和已有元数据。",
+          "location": "资源文件列表 → 排序 / 点击名称",
+          "entry": "index.html#results-title",
+          "sources": ["app.js", "core.js"]
+        },
+        {
+          "id": "export",
+          "name": "XML 筛选结果导出",
+          "purpose": "导出所有匹配记录的 CSV，不限于当前页，保留原始 FileSize 字节数。",
+          "location": "页面顶部 → 导出结果",
+          "entry": "index.html#export-button",
+          "sources": ["app.js", "core.js"]
+        }
+      ]
+    },
+    {
+      "id": "unity-bundle",
+      "name": "Unity Bundle 分析工具",
+      "category": "资源分析",
+      "summary": "拖入普通 UnityFS Bundle，生成类型占比、资源明细、重复纹理与优化建议，支持筛选和报告导出。",
+      "directory": "Assets/Unity-Bundle分析工具",
+      "entry": "index.html",
+      "readme": "README.md",
+      "launcher": "启动Bundle分析工具.cmd",
+      "automation": {"runtime": "node", "entry": "server.cjs"},
+      "keywords": ["Unity", "Bundle", "AssetBundle", "UnityFS", "Texture2D", "AudioClip", "资源明细", "资源占比", "重复纹理", "优化", "JSON", "CSV"],
+      "inputs": ["普通未加密 UnityFS Bundle（含无后缀文件）", "本工具导出的完整历史 JSON"],
+      "outputs": ["中文 Markdown 报告", "完整 JSON 分析数据", "全部或筛选后的资源 CSV"],
+      "usage": {
+        "mode": "local-service",
+        "requirements": ["离线查看内置报告与历史 JSON 只需现代浏览器。", "解析新 Bundle 需要 Node.js 18+ 和 uv，或配置 BUNDLE_PYTHON 并安装 analysis/requirements.txt 中的依赖。", "首次解析可能下载 Python 与依赖；Bundle 内容仅传给本机服务。", "最后工具页面关闭约 8 秒后自动释放端口；启动后 2 分钟未打开页面也会退出。"],
+        "steps": ["通过根目录一键入口打开本机导航，直接点击打开工具；服务自动启动或复用并进入解析页面，无需下载脚本或确认弹窗。", "在自动打开的实际本机网址拖入 Bundle；使用时保留服务窗口，地址以窗口显示为准。", "需要保留结果先导出完整 JSON；用完点击顶部退出工具，或关闭所有工具页面，服务会自动释放端口。"],
+        "serviceUrl": "http://127.0.0.1:8766/index.html"
+      },
+      "features": [
+        {
+          "id": "lifecycle",
+          "name": "Bundle 退出与端口释放",
+          "purpose": "退出本页解析功能，或在最后工具页面关闭约 8 秒后自动结束服务并释放端口；刷新和其他标签页不会被误关闭。",
+          "location": "顶部退出工具 / 关闭全部工具标签页",
+          "entry": "index.html#overview",
+          "sources": ["session-lifecycle.cjs", "bundle-app.js", "bundle-api.cjs", "server.cjs", "startup.cjs"]
+        },
+        {
+          "id": "analysis",
+          "name": "Bundle 拖入解析与报告生成",
+          "purpose": "通过本机 Node.js / Python 服务读取普通 UnityFS Bundle，重新生成当前文件报告。",
+          "location": "启动本机服务 → 导入 Bundle / 拖入文件",
+          "entry": "index.html#overview",
+          "sources": ["server.cjs", "startup.cjs", "bundle-api.cjs", "analysis/analyze_uploaded_bundle.py", "analysis/inspect_bundle.py"]
+        },
+        {
+          "id": "overview",
+          "name": "Bundle 资源占比",
+          "purpose": "区分磁盘体积与解压体积，按资源类型统计占比并查看最大资源。占比不代表下载占比或运行时内存。",
+          "location": "分析概览",
+          "entry": "index.html#overview",
+          "sources": ["bundle-app.js", "bundle-core.js"]
+        },
+        {
+          "id": "resources",
+          "name": "Bundle 资源明细",
+          "purpose": "按名称、路径、对象 ID、类型、格式、大小与重复状态筛选；排序、查看详情并导出匹配 CSV。",
+          "location": "资源明细",
+          "entry": "index.html#resources",
+          "sources": ["bundle-app.js", "bundle-core.js"]
+        },
+        {
+          "id": "duplicates",
+          "name": "Bundle 重复纹理",
+          "purpose": "查看编码内容相同的纹理组、源路径与额外负载；替换前仍需核对引用及导入设置。",
+          "location": "重复纹理",
+          "entry": "index.html#duplicates",
+          "sources": ["bundle-app.js", "bundle-core.js", "analysis/analyze_uploaded_bundle.py"]
+        },
+        {
+          "id": "advice",
+          "name": "Bundle 原因与优化建议",
+          "purpose": "结合当前文件的纹理、音频与其他资源数据给出原因和优先建议，估算预算需重新打包验证。",
+          "location": "优化建议",
+          "entry": "index.html#advice",
+          "sources": ["bundle-core.js", "bundle-app.js"]
+        },
+        {
+          "id": "export",
+          "name": "Bundle 报告导出与历史查看",
+          "purpose": "导出 Markdown、JSON、CSV；导入历史 JSON 后离线筛选，无需重新解析 Bundle。",
+          "location": "顶部导出报告 / 拖入区导入历史 JSON",
+          "entry": "index.html#overview",
+          "sources": ["bundle-app.js", "bundle-core.js"]
+        }
+      ]
+    }
+  ]
+}

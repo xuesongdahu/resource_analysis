@@ -1,0 +1,5 @@
+node_modules/
+bundle-preview.png
+__pycache__/
+*.pyc
+*.log

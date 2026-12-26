@@ -1,0 +1,7 @@
+node_modules/
+preview.png
+bundle-preview.png
+__pycache__/
+Assets/development/artifacts/*.png
+Assets/development/artifacts/*.log
+*.log

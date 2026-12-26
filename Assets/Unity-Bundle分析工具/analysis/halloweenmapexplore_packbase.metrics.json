@@ -1,0 +1,366 @@
+{
+  "disk_mib": 32.895254135131836,
+  "uncompressed_mib": 75.15180969238281,
+  "compression_ratio_percent": 43.77173919002247,
+  "rows": [
+    {
+      "type": "Texture2D",
+      "count": 695,
+      "mib": 39.748390197753906,
+      "percent": 52.89079579115271
+    },
+    {
+      "type": "AudioClip",
+      "count": 61,
+      "mib": 20.293720245361328,
+      "percent": 27.00363481389091
+    },
+    {
+      "type": "ParticleSystem",
+      "count": 1051,
+      "mib": 7.4392547607421875,
+      "percent": 9.898969554017553
+    },
+    {
+      "type": "TextAsset",
+      "count": 58,
+      "mib": 2.6453704833984375,
+      "percent": 3.5200356375005097
+    },
+    {
+      "type": "AssetBundle",
+      "count": 1,
+      "mib": 0.5899887084960938,
+      "percent": 0.7850625432854925
+    },
+    {
+      "type": "RectTransform",
+      "count": 3876,
+      "mib": 0.43466949462890625,
+      "percent": 0.5783885929136358
+    },
+    {
+      "type": "Sprite",
+      "count": 622,
+      "mib": 0.43096923828125,
+      "percent": 0.5734648840065549
+    },
+    {
+      "type": "MonoBehaviour",
+      "count": 2714,
+      "mib": 0.41873931884765625,
+      "percent": 0.5571912646703684
+    },
+    {
+      "type": "Shader",
+      "count": 30,
+      "mib": 0.38390350341796875,
+      "percent": 0.510837337103913
+    },
+    {
+      "type": "AnimationClip",
+      "count": 131,
+      "mib": 0.38207244873046875,
+      "percent": 0.5084008625931926
+    },
+    {
+      "type": "GameObject",
+      "count": 6658,
+      "mib": 0.3417377471923828,
+      "percent": 0.4547298975117301
+    },
+    {
+      "type": "ParticleSystemRenderer",
+      "count": 1051,
+      "mib": 0.296783447265625,
+      "percent": 0.3949119102792626
+    },
+    {
+      "type": "Mesh",
+      "count": 23,
+      "mib": 0.22026443481445312,
+      "percent": 0.29309265567397047
+    },
+    {
+      "type": "Transform",
+      "count": 2782,
+      "mib": 0.21869277954101562,
+      "percent": 0.29100134838560215
+    }
+  ],
+  "other_bytes": 4265101,
+  "overhead_mib": 0.9575567245483398,
+  "duplicate_groups": 66,
+  "duplicate_redundant_texture_bytes": 2802976,
+  "bg_count": 7,
+  "bg_total_bytes": 5413408,
+  "bg_names": [
+    "streak_window_bg",
+    "mapexplore_task_bg3",
+    "mapexploremash_img",
+    "dreamRoad_start_bg",
+    "streak_mainwindow_bg",
+    "ui_secondary_progress_bg",
+    "kldk_art_book_panel"
+  ],
+  "rgba32": [
+    {
+      "name": "mapexplore_7",
+      "m_Width": 256,
+      "m_Height": 256,
+      "m_MipCount": 1,
+      "logical_bytes": 262360
+    },
+    {
+      "name": "bao",
+      "m_Width": 468,
+      "m_Height": 104,
+      "m_MipCount": 9,
+      "logical_bytes": 259660
+    },
+    {
+      "name": "Default-ParticleSystem",
+      "m_Width": 64,
+      "m_Height": 64,
+      "m_MipCount": 7,
+      "logical_bytes": 22072
+    }
+  ],
+  "pcm": {
+    "count": 54,
+    "seconds": 165.73697946965694,
+    "payload_bytes": 21212928
+  },
+  "long_pcm": {
+    "count": 41,
+    "seconds": 156.95999991893768,
+    "payload_bytes": 20096128
+  },
+  "short_pcm": {
+    "count": 13,
+    "seconds": 8.776979550719261,
+    "payload_bytes": 1116800
+  },
+  "top_audio_5": [
+    {
+      "name": "Sound_HalloweenBGM",
+      "mib": 7.884075164794922,
+      "seconds": 64.58399963378906
+    },
+    {
+      "name": "Sound_DarkCorridor_3",
+      "mib": 1.0110282897949219,
+      "seconds": 8.279999732971191
+    },
+    {
+      "name": "Sound_DarkCorridor_1",
+      "mib": 0.6638603210449219,
+      "seconds": 5.435999870300293
+    },
+    {
+      "name": "Sound_DarkCorridor_2",
+      "mib": 0.6023368835449219,
+      "seconds": 4.932000160217285
+    },
+    {
+      "name": "SfxDiscover",
+      "mib": 0.4880714416503906,
+      "seconds": 3.996000051498413
+    }
+  ],
+  "spine_text_top": [
+    {
+      "name": "mapexplore_10.skel",
+      "mib": 0.5461044311523438,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_10/mapexplore_10.skel.bytes"
+      ]
+    },
+    {
+      "name": "mapexplore_11",
+      "mib": 0.3495903015136719,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_11/mapexplore_11.json"
+      ]
+    },
+    {
+      "name": "mapexplore_olivia.skel",
+      "mib": 0.2930030822753906,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_olivia/mapexplore_olivia.skel.bytes"
+      ]
+    },
+    {
+      "name": "mapexplore_1",
+      "mib": 0.22579574584960938,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_1/mapexplore_1.json"
+      ]
+    },
+    {
+      "name": "illus_mapexplore_end",
+      "mib": 0.09624862670898438,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_end/illus_mapexplore_end.json"
+      ]
+    },
+    {
+      "name": "px_halloween_mapExplore_cat",
+      "mib": 0.0881195068359375,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/px_halloween_mapexplore_cat/px_halloween_mapexplore_cat.json"
+      ]
+    },
+    {
+      "name": "mapexplore_bomb_3.skel",
+      "mib": 0.08687591552734375,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_3/mapexplore_bomb_3.skel.bytes"
+      ]
+    },
+    {
+      "name": "mapexplore_bomb_2.skel",
+      "mib": 0.08667373657226562,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_2/mapexplore_bomb_2.skel.bytes"
+      ]
+    },
+    {
+      "name": "mapexplore_bomb_1.skel",
+      "mib": 0.08632278442382812,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_1/mapexplore_bomb_1.skel.bytes"
+      ]
+    },
+    {
+      "name": "mapexplore_3",
+      "mib": 0.08621597290039062,
+      "path": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_3/mapexplore_3.json"
+      ]
+    }
+  ],
+  "texture_folders": {
+    "其他贴图": {
+      "count": 658,
+      "bytes": 22167780
+    },
+    "Spine贴图": {
+      "count": 28,
+      "bytes": 12692392
+    },
+    "oversize大图": {
+      "count": 7,
+      "bytes": 5414976
+    },
+    "图集生成贴图": {
+      "count": 2,
+      "bytes": 1404060
+    }
+  },
+  "large_texture_alpha": [
+    {
+      "name": "mapexplore_10",
+      "nonzero_percent": 58.45,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "illus_mapexplore_start",
+      "nonzero_percent": 72.16,
+      "bbox_percent": 99.66
+    },
+    {
+      "name": "mapexplore_11",
+      "nonzero_percent": 43.25,
+      "bbox_percent": 99.85
+    },
+    {
+      "name": "sactx-0-2048x1024-ASTC 6x6-icon-75bd2dcd",
+      "nonzero_percent": 51.5,
+      "bbox_percent": 85.34
+    },
+    {
+      "name": "ui_secondary_progress_bg",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "mapexplore_task_bg3",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "mapexploremash_img",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "dreamRoad_start_bg",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "streak_mainwindow_bg",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "kldk_art_book_panel",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "streak_window_bg",
+      "nonzero_percent": 99.53,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "illus_mapexplore_end",
+      "nonzero_percent": 62.48,
+      "bbox_percent": 98.22
+    },
+    {
+      "name": "mapexplore_task_bg3",
+      "nonzero_percent": 99.47,
+      "bbox_percent": 100.0
+    },
+    {
+      "name": "sactx-0-1024x1024-ASTC 6x6-Sprites-4b74e6d3",
+      "nonzero_percent": 34.87,
+      "bbox_percent": 54.23
+    }
+  ],
+  "particle_bytes": 8111824,
+  "sprite_atlases": [
+    {
+      "name": "Sprites",
+      "packed_sprite_count": 4,
+      "logical_bytes": 576
+    },
+    {
+      "name": "icon",
+      "packed_sprite_count": 50,
+      "logical_bytes": 6664
+    }
+  ],
+  "audio_budget_model": {
+    "96": {
+      "bytes": 1883519.9990272522,
+      "saved_bytes": 18212608.000972748
+    },
+    "128": {
+      "bytes": 2511359.998703003,
+      "saved_bytes": 17584768.001296997
+    }
+  },
+  "bgm_budget_model": {
+    "96": {
+      "bytes": 775007.9956054688,
+      "saved_bytes": 7491872.004394531
+    },
+    "128": {
+      "bytes": 1033343.994140625,
+      "saved_bytes": 7233536.005859375
+    }
+  }
+}

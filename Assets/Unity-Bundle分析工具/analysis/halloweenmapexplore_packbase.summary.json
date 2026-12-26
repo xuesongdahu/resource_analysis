@@ -1,0 +1,6652 @@
+{
+  "source": "C:\\Users\\Administrator\\Downloads\\halloweenmapexplore_packbase",
+  "generated_at": "2026-12-24 11:10:25",
+  "header": {
+    "signature": "UnityFS",
+    "format_version": 8,
+    "unity_version": "5.x.x",
+    "revision": "2022.3.62f3c1",
+    "disk_bytes": 34493174,
+    "declared_bytes": 34493174,
+    "compressed_block_info_bytes": 110,
+    "uncompressed_block_info_bytes": 219,
+    "flags": 579,
+    "block_info_compression": "LZ4HC"
+  },
+  "layout": {
+    "blocks": [
+      {
+        "index": 0,
+        "uncompressed_bytes": 78802384,
+        "compressed_bytes": 34492998,
+        "flags": 65,
+        "compression": "LZMA",
+        "logical_offset": 0,
+        "physical_offset": null
+      }
+    ],
+    "directories": [
+      {
+        "offset": 0,
+        "size": 16012544,
+        "flags": 4,
+        "path": "CAB-e4ac248f686234728cc778eb3ff0bac9"
+      },
+      {
+        "offset": 16012544,
+        "size": 41520656,
+        "flags": 0,
+        "path": "CAB-e4ac248f686234728cc778eb3ff0bac9.resS"
+      },
+      {
+        "offset": 57533200,
+        "size": 21269184,
+        "flags": 0,
+        "path": "CAB-e4ac248f686234728cc778eb3ff0bac9.resource"
+      }
+    ],
+    "uncompressed_bytes": 78802384,
+    "compressed_data_bytes": 34492998
+  },
+  "object_count": 23865,
+  "container_count": 2071,
+  "object_logical_bytes": 77798313,
+  "overhead_bytes": 1004071,
+  "types": [
+    {
+      "type": "Texture2D",
+      "count": 695,
+      "serialized_bytes": 158568,
+      "stream_bytes": 41520640,
+      "logical_bytes": 41679208,
+      "percent_uncompressed": 52.89079579115271
+    },
+    {
+      "type": "AudioClip",
+      "count": 61,
+      "serialized_bytes": 10324,
+      "stream_bytes": 21269184,
+      "logical_bytes": 21279508,
+      "percent_uncompressed": 27.00363481389091
+    },
+    {
+      "type": "ParticleSystem",
+      "count": 1051,
+      "serialized_bytes": 7800624,
+      "stream_bytes": 0,
+      "logical_bytes": 7800624,
+      "percent_uncompressed": 9.898969554017553
+    },
+    {
+      "type": "TextAsset",
+      "count": 58,
+      "serialized_bytes": 2773872,
+      "stream_bytes": 0,
+      "logical_bytes": 2773872,
+      "percent_uncompressed": 3.5200356375005097
+    },
+    {
+      "type": "AssetBundle",
+      "count": 1,
+      "serialized_bytes": 618648,
+      "stream_bytes": 0,
+      "logical_bytes": 618648,
+      "percent_uncompressed": 0.7850625432854925
+    },
+    {
+      "type": "RectTransform",
+      "count": 3876,
+      "serialized_bytes": 455784,
+      "stream_bytes": 0,
+      "logical_bytes": 455784,
+      "percent_uncompressed": 0.5783885929136358
+    },
+    {
+      "type": "Sprite",
+      "count": 622,
+      "serialized_bytes": 451904,
+      "stream_bytes": 0,
+      "logical_bytes": 451904,
+      "percent_uncompressed": 0.5734648840065549
+    },
+    {
+      "type": "MonoBehaviour",
+      "count": 2714,
+      "serialized_bytes": 439080,
+      "stream_bytes": 0,
+      "logical_bytes": 439080,
+      "percent_uncompressed": 0.5571912646703684
+    },
+    {
+      "type": "Shader",
+      "count": 30,
+      "serialized_bytes": 402552,
+      "stream_bytes": 0,
+      "logical_bytes": 402552,
+      "percent_uncompressed": 0.510837337103913
+    },
+    {
+      "type": "AnimationClip",
+      "count": 131,
+      "serialized_bytes": 400632,
+      "stream_bytes": 0,
+      "logical_bytes": 400632,
+      "percent_uncompressed": 0.5084008625931926
+    },
+    {
+      "type": "GameObject",
+      "count": 6658,
+      "serialized_bytes": 358338,
+      "stream_bytes": 0,
+      "logical_bytes": 358338,
+      "percent_uncompressed": 0.4547298975117301
+    },
+    {
+      "type": "ParticleSystemRenderer",
+      "count": 1051,
+      "serialized_bytes": 311200,
+      "stream_bytes": 0,
+      "logical_bytes": 311200,
+      "percent_uncompressed": 0.3949119102792626
+    },
+    {
+      "type": "Mesh",
+      "count": 23,
+      "serialized_bytes": 230964,
+      "stream_bytes": 0,
+      "logical_bytes": 230964,
+      "percent_uncompressed": 0.29309265567397047
+    },
+    {
+      "type": "Transform",
+      "count": 2782,
+      "serialized_bytes": 229316,
+      "stream_bytes": 0,
+      "logical_bytes": 229316,
+      "percent_uncompressed": 0.29100134838560215
+    },
+    {
+      "type": "SpriteRenderer",
+      "count": 672,
+      "serialized_bytes": 131712,
+      "stream_bytes": 0,
+      "logical_bytes": 131712,
+      "percent_uncompressed": 0.1671421514354185
+    },
+    {
+      "type": "AnimatorController",
+      "count": 67,
+      "serialized_bytes": 63536,
+      "stream_bytes": 0,
+      "logical_bytes": 63536,
+      "percent_uncompressed": 0.08062700235058878
+    },
+    {
+      "type": "Material",
+      "count": 176,
+      "serialized_bytes": 52424,
+      "stream_bytes": 0,
+      "logical_bytes": 52424,
+      "percent_uncompressed": 0.06652590611979455
+    },
+    {
+      "type": "Canvas",
+      "count": 665,
+      "serialized_bytes": 41895,
+      "stream_bytes": 0,
+      "logical_bytes": 41895,
+      "percent_uncompressed": 0.05316463522220343
+    },
+    {
+      "type": "CanvasRenderer",
+      "count": 1915,
+      "serialized_bytes": 24895,
+      "stream_bytes": 0,
+      "logical_bytes": 24895,
+      "percent_uncompressed": 0.03159168382520001
+    },
+    {
+      "type": "BoxCollider2D",
+      "count": 142,
+      "serialized_bytes": 19880,
+      "stream_bytes": 0,
+      "logical_bytes": 19880,
+      "percent_uncompressed": 0.025227663163084
+    },
+    {
+      "type": "Animator",
+      "count": 155,
+      "serialized_bytes": 8680,
+      "stream_bytes": 0,
+      "logical_bytes": 8680,
+      "percent_uncompressed": 0.011014895183881747
+    },
+    {
+      "type": "SpriteAtlas",
+      "count": 2,
+      "serialized_bytes": 7240,
+      "stream_bytes": 0,
+      "logical_bytes": 7240,
+      "percent_uncompressed": 0.009187539300841457
+    },
+    {
+      "type": "CanvasGroup",
+      "count": 214,
+      "serialized_bytes": 5136,
+      "stream_bytes": 0,
+      "logical_bytes": 5136,
+      "percent_uncompressed": 0.006517569316177033
+    },
+    {
+      "type": "MeshRenderer",
+      "count": 30,
+      "serialized_bytes": 4644,
+      "stream_bytes": 0,
+      "logical_bytes": 4644,
+      "percent_uncompressed": 0.005893222722804934
+    },
+    {
+      "type": "TrailRenderer",
+      "count": 7,
+      "serialized_bytes": 2833,
+      "stream_bytes": 0,
+      "logical_bytes": 2833,
+      "percent_uncompressed": 0.0035950689004535705
+    },
+    {
+      "type": "MonoScript",
+      "count": 30,
+      "serialized_bytes": 2744,
+      "stream_bytes": 0,
+      "logical_bytes": 2744,
+      "percent_uncompressed": 0.0034821281549045524
+    },
+    {
+      "type": "MeshFilter",
+      "count": 29,
+      "serialized_bytes": 696,
+      "stream_bytes": 0,
+      "logical_bytes": 696,
+      "percent_uncompressed": 0.00088322201013614
+    },
+    {
+      "type": "SortingGroup",
+      "count": 7,
+      "serialized_bytes": 196,
+      "stream_bytes": 0,
+      "logical_bytes": 196,
+      "percent_uncompressed": 0.00024872343963603944
+    },
+    {
+      "type": "SpriteMask",
+      "count": 1,
+      "serialized_bytes": 172,
+      "stream_bytes": 0,
+      "logical_bytes": 172,
+      "percent_uncompressed": 0.00021826750825203463
+    }
+  ],
+  "texture_formats": {
+    "ASTC_RGB_6x6": {
+      "count": 692,
+      "bytes": 41135116
+    },
+    "RGBA32": {
+      "count": 3,
+      "bytes": 544092
+    }
+  },
+  "texture_dimensions": {
+    "1024x1024": {
+      "count": 23,
+      "bytes": 10765712
+    },
+    "1010x1714": {
+      "count": 7,
+      "bytes": 5414976
+    },
+    "256x256": {
+      "count": 116,
+      "bytes": 3690648
+    },
+    "512x512": {
+      "count": 16,
+      "bytes": 1897168
+    },
+    "2048x2048": {
+      "count": 1,
+      "bytes": 1871644
+    },
+    "635x691": {
+      "count": 7,
+      "bytes": 1378776
+    },
+    "1756x1756": {
+      "count": 1,
+      "bytes": 1373812
+    },
+    "2027x1043": {
+      "count": 1,
+      "bytes": 941212
+    },
+    "2048x1024": {
+      "count": 1,
+      "bytes": 935956
+    },
+    "1288x1288": {
+      "count": 1,
+      "bytes": 739824
+    },
+    "1010x1544": {
+      "count": 1,
+      "bytes": 697856
+    },
+    "904x844": {
+      "count": 2,
+      "bytes": 681760
+    },
+    "1010x874": {
+      "count": 1,
+      "bytes": 395012
+    },
+    "801x985": {
+      "count": 1,
+      "bytes": 353976
+    },
+    "746x1024": {
+      "count": 1,
+      "bytes": 342224
+    },
+    "680x1024": {
+      "count": 1,
+      "bytes": 312136
+    },
+    "648x1024": {
+      "count": 1,
+      "bytes": 295724
+    },
+    "1024x300": {
+      "count": 2,
+      "bytes": 274016
+    },
+    "468x104": {
+      "count": 1,
+      "bytes": 259660
+    },
+    "519x995": {
+      "count": 1,
+      "bytes": 231304
+    },
+    "128x128": {
+      "count": 25,
+      "bytes": 199404
+    },
+    "512x210": {
+      "count": 4,
+      "bytes": 193548
+    },
+    "513x802": {
+      "count": 1,
+      "bytes": 184612
+    },
+    "779x523": {
+      "count": 1,
+      "bytes": 183256
+    },
+    "1052x366": {
+      "count": 1,
+      "bytes": 172012
+    },
+    "882x212": {
+      "count": 2,
+      "bytes": 169800
+    },
+    "604x604": {
+      "count": 1,
+      "bytes": 163436
+    },
+    "652x268": {
+      "count": 2,
+      "bytes": 157412
+    },
+    "145x145": {
+      "count": 15,
+      "bytes": 153416
+    },
+    "1102x305": {
+      "count": 1,
+      "bytes": 150380
+    },
+    "669x483": {
+      "count": 1,
+      "bytes": 145368
+    },
+    "512x602": {
+      "count": 1,
+      "bytes": 139212
+    },
+    "210x210": {
+      "count": 7,
+      "bytes": 138788
+    },
+    "557x553": {
+      "count": 1,
+      "bytes": 138604
+    },
+    "854x346": {
+      "count": 1,
+      "bytes": 132940
+    },
+    "1024x285": {
+      "count": 1,
+      "bytes": 131548
+    },
+    "1024x280": {
+      "count": 1,
+      "bytes": 128816
+    },
+    "1188x236": {
+      "count": 1,
+      "bytes": 126936
+    },
+    "896x310": {
+      "count": 1,
+      "bytes": 125028
+    },
+    "613x427": {
+      "count": 1,
+      "bytes": 118872
+    },
+    "748x346": {
+      "count": 1,
+      "bytes": 116220
+    },
+    "900x262": {
+      "count": 1,
+      "bytes": 105836
+    },
+    "540x438": {
+      "count": 1,
+      "bytes": 105344
+    },
+    "252x256": {
+      "count": 3,
+      "bytes": 87372
+    },
+    "902x216": {
+      "count": 1,
+      "bytes": 87200
+    },
+    "512x370": {
+      "count": 1,
+      "bytes": 85536
+    },
+    "1129x165": {
+      "count": 1,
+      "bytes": 84908
+    },
+    "881x212": {
+      "count": 1,
+      "bytes": 84900
+    },
+    "500x374": {
+      "count": 1,
+      "bytes": 84896
+    },
+    "659x285": {
+      "count": 1,
+      "bytes": 84700
+    },
+    "529x354": {
+      "count": 1,
+      "bytes": 84256
+    },
+    "945x198": {
+      "count": 1,
+      "bytes": 83644
+    },
+    "512x117": {
+      "count": 3,
+      "bytes": 83252
+    },
+    "315x286": {
+      "count": 2,
+      "bytes": 81880
+    },
+    "336x512": {
+      "count": 1,
+      "bytes": 77296
+    },
+    "467x363": {
+      "count": 1,
+      "bytes": 76368
+    },
+    "150x150": {
+      "count": 7,
+      "bytes": 71632
+    },
+    "1024x151": {
+      "count": 1,
+      "bytes": 71360
+    },
+    "715x220": {
+      "count": 1,
+      "bytes": 71260
+    },
+    "692x228": {
+      "count": 1,
+      "bytes": 70764
+    },
+    "122x143": {
+      "count": 8,
+      "bytes": 66260
+    },
+    "256x186": {
+      "count": 3,
+      "bytes": 64676
+    },
+    "256x255": {
+      "count": 2,
+      "bytes": 59632
+    },
+    "254x256": {
+      "count": 2,
+      "bytes": 59624
+    },
+    "512x256": {
+      "count": 1,
+      "bytes": 59404
+    },
+    "504x263": {
+      "count": 1,
+      "bytes": 59360
+    },
+    "250x256": {
+      "count": 2,
+      "bytes": 58248
+    },
+    "249x256": {
+      "count": 2,
+      "bytes": 58248
+    },
+    "413x309": {
+      "count": 1,
+      "bytes": 57648
+    },
+    "250x252": {
+      "count": 2,
+      "bytes": 56892
+    },
+    "477x246": {
+      "count": 1,
+      "bytes": 52712
+    },
+    "241x223": {
+      "count": 2,
+      "bytes": 50308
+    },
+    "256x201": {
+      "count": 2,
+      "bytes": 47208
+    },
+    "405x126": {
+      "count": 2,
+      "bytes": 46136
+    },
+    "740x134": {
+      "count": 1,
+      "bytes": 45860
+    },
+    "288x348": {
+      "count": 1,
+      "bytes": 44768
+    },
+    "447x106": {
+      "count": 2,
+      "bytes": 43660
+    },
+    "326x283": {
+      "count": 1,
+      "bytes": 42464
+    },
+    "512x169": {
+      "count": 1,
+      "bytes": 40140
+    },
+    "122x109": {
+      "count": 6,
+      "bytes": 39720
+    },
+    "163x170": {
+      "count": 3,
+      "bytes": 39652
+    },
+    "201x206": {
+      "count": 2,
+      "bytes": 38540
+    },
+    "624x133": {
+      "count": 1,
+      "bytes": 38484
+    },
+    "64x64": {
+      "count": 8,
+      "bytes": 37292
+    },
+    "322x250": {
+      "count": 1,
+      "bytes": 36512
+    },
+    "260x150": {
+      "count": 2,
+      "bytes": 35656
+    },
+    "280x280": {
+      "count": 1,
+      "bytes": 35564
+    },
+    "179x211": {
+      "count": 2,
+      "bytes": 35024
+    },
+    "128x256": {
+      "count": 2,
+      "bytes": 30744
+    },
+    "256x128": {
+      "count": 2,
+      "bytes": 30744
+    },
+    "512x128": {
+      "count": 1,
+      "bytes": 30492
+    },
+    "182x176": {
+      "count": 2,
+      "bytes": 30204
+    },
+    "165x195": {
+      "count": 2,
+      "bytes": 30012
+    },
+    "116x108": {
+      "count": 5,
+      "bytes": 29980
+    },
+    "920x72": {
+      "count": 1,
+      "bytes": 29796
+    },
+    "341x187": {
+      "count": 1,
+      "bytes": 29400
+    },
+    "247x256": {
+      "count": 1,
+      "bytes": 29116
+    },
+    "758x84": {
+      "count": 1,
+      "bytes": 28680
+    },
+    "442x140": {
+      "count": 1,
+      "bytes": 28644
+    },
+    "341x186": {
+      "count": 1,
+      "bytes": 28488
+    },
+    "247x250": {
+      "count": 1,
+      "bytes": 28436
+    },
+    "174x178": {
+      "count": 2,
+      "bytes": 28288
+    },
+    "512x119": {
+      "count": 1,
+      "bytes": 27752
+    },
+    "244x241": {
+      "count": 1,
+      "bytes": 27132
+    },
+    "228x256": {
+      "count": 1,
+      "bytes": 26380
+    },
+    "225x256": {
+      "count": 1,
+      "bytes": 26368
+    },
+    "561x101": {
+      "count": 1,
+      "bytes": 25796
+    },
+    "256x220": {
+      "count": 1,
+      "bytes": 25700
+    },
+    "218x256": {
+      "count": 1,
+      "bytes": 25692
+    },
+    "163x164": {
+      "count": 2,
+      "bytes": 25532
+    },
+    "237x231": {
+      "count": 1,
+      "bytes": 25184
+    },
+    "256x208": {
+      "count": 1,
+      "bytes": 24324
+    },
+    "228x230": {
+      "count": 1,
+      "bytes": 23936
+    },
+    "158x160": {
+      "count": 2,
+      "bytes": 23772
+    },
+    "160x160": {
+      "count": 2,
+      "bytes": 23752
+    },
+    "64x256": {
+      "count": 3,
+      "bytes": 23420
+    },
+    "224x225": {
+      "count": 1,
+      "bytes": 23328
+    },
+    "256x196": {
+      "count": 1,
+      "bytes": 22940
+    },
+    "232x214": {
+      "count": 1,
+      "bytes": 22696
+    },
+    "300x164": {
+      "count": 1,
+      "bytes": 22616
+    },
+    "200x120": {
+      "count": 2,
+      "bytes": 22244
+    },
+    "125x125": {
+      "count": 3,
+      "bytes": 21836
+    },
+    "256x185": {
+      "count": 1,
+      "bytes": 21540
+    },
+    "234x204": {
+      "count": 1,
+      "bytes": 21444
+    },
+    "256x177": {
+      "count": 1,
+      "bytes": 20868
+    },
+    "208x212": {
+      "count": 1,
+      "bytes": 20388
+    },
+    "92x90": {
+      "count": 5,
+      "bytes": 20384
+    },
+    "256x174": {
+      "count": 1,
+      "bytes": 20168
+    },
+    "410x108": {
+      "count": 1,
+      "bytes": 20112
+    },
+    "120x120": {
+      "count": 3,
+      "bytes": 19876
+    },
+    "226x192": {
+      "count": 1,
+      "bytes": 19672
+    },
+    "150x143": {
+      "count": 2,
+      "bytes": 19668
+    },
+    "152x137": {
+      "count": 2,
+      "bytes": 19616
+    },
+    "256x164": {
+      "count": 1,
+      "bytes": 19508
+    },
+    "203x209": {
+      "count": 1,
+      "bytes": 19284
+    },
+    "207x200": {
+      "count": 1,
+      "bytes": 19276
+    },
+    "115x172": {
+      "count": 2,
+      "bytes": 19040
+    },
+    "147x136": {
+      "count": 2,
+      "bytes": 18836
+    },
+    "256x162": {
+      "count": 1,
+      "bytes": 18808
+    },
+    "200x200": {
+      "count": 1,
+      "bytes": 18704
+    },
+    "125x159": {
+      "count": 2,
+      "bytes": 18624
+    },
+    "152x126": {
+      "count": 2,
+      "bytes": 17904
+    },
+    "121x150": {
+      "count": 2,
+      "bytes": 17280
+    },
+    "282x132": {
+      "count": 1,
+      "bytes": 16772
+    },
+    "256x140": {
+      "count": 1,
+      "bytes": 16728
+    },
+    "125x140": {
+      "count": 2,
+      "bytes": 16608
+    },
+    "94x89": {
+      "count": 4,
+      "bytes": 16268
+    },
+    "139x244": {
+      "count": 1,
+      "bytes": 15976
+    },
+    "127x128": {
+      "count": 2,
+      "bytes": 15960
+    },
+    "181x183": {
+      "count": 1,
+      "bytes": 15608
+    },
+    "182x183": {
+      "count": 1,
+      "bytes": 15592
+    },
+    "184x180": {
+      "count": 1,
+      "bytes": 15104
+    },
+    "105x146": {
+      "count": 2,
+      "bytes": 14880
+    },
+    "226x141": {
+      "count": 1,
+      "bytes": 14812
+    },
+    "154x98": {
+      "count": 2,
+      "bytes": 14624
+    },
+    "180x179": {
+      "count": 1,
+      "bytes": 14612
+    },
+    "136x109": {
+      "count": 2,
+      "bytes": 14464
+    },
+    "311x102": {
+      "count": 1,
+      "bytes": 14372
+    },
+    "173x173": {
+      "count": 1,
+      "bytes": 13672
+    },
+    "183x153": {
+      "count": 1,
+      "bytes": 13132
+    },
+    "149x192": {
+      "count": 1,
+      "bytes": 13036
+    },
+    "122x225": {
+      "count": 1,
+      "bytes": 13000
+    },
+    "164x164": {
+      "count": 1,
+      "bytes": 12772
+    },
+    "135x200": {
+      "count": 1,
+      "bytes": 12732
+    },
+    "103x124": {
+      "count": 2,
+      "bytes": 12576
+    },
+    "129x98": {
+      "count": 2,
+      "bytes": 12416
+    },
+    "452x56": {
+      "count": 1,
+      "bytes": 12392
+    },
+    "160x164": {
+      "count": 1,
+      "bytes": 12324
+    },
+    "163x157": {
+      "count": 1,
+      "bytes": 12320
+    },
+    "154x172": {
+      "count": 1,
+      "bytes": 12292
+    },
+    "150x175": {
+      "count": 1,
+      "bytes": 12224
+    },
+    "264x99": {
+      "count": 1,
+      "bytes": 12208
+    },
+    "131x201": {
+      "count": 1,
+      "bytes": 12192
+    },
+    "116x104": {
+      "count": 2,
+      "bytes": 11984
+    },
+    "149x169": {
+      "count": 1,
+      "bytes": 11836
+    },
+    "149x170": {
+      "count": 1,
+      "bytes": 11828
+    },
+    "127x95": {
+      "count": 2,
+      "bytes": 11744
+    },
+    "181x137": {
+      "count": 1,
+      "bytes": 11624
+    },
+    "147x163": {
+      "count": 1,
+      "bytes": 11436
+    },
+    "168x146": {
+      "count": 1,
+      "bytes": 11432
+    },
+    "256x95": {
+      "count": 1,
+      "bytes": 11232
+    },
+    "162x148": {
+      "count": 1,
+      "bytes": 11040
+    },
+    "151x153": {
+      "count": 1,
+      "bytes": 11032
+    },
+    "161x149": {
+      "count": 1,
+      "bytes": 11016
+    },
+    "160x147": {
+      "count": 1,
+      "bytes": 11016
+    },
+    "134x170": {
+      "count": 1,
+      "bytes": 10896
+    },
+    "109x100": {
+      "count": 2,
+      "bytes": 10816
+    },
+    "154x150": {
+      "count": 1,
+      "bytes": 10640
+    },
+    "149x151": {
+      "count": 1,
+      "bytes": 10616
+    },
+    "160x140": {
+      "count": 1,
+      "bytes": 10604
+    },
+    "141x162": {
+      "count": 1,
+      "bytes": 10600
+    },
+    "161x142": {
+      "count": 1,
+      "bytes": 10580
+    },
+    "256x90": {
+      "count": 1,
+      "bytes": 10556
+    },
+    "174x128": {
+      "count": 1,
+      "bytes": 10440
+    },
+    "147x147": {
+      "count": 1,
+      "bytes": 10224
+    },
+    "146x147": {
+      "count": 1,
+      "bytes": 10220
+    },
+    "144x151": {
+      "count": 1,
+      "bytes": 10208
+    },
+    "136x162": {
+      "count": 1,
+      "bytes": 10176
+    },
+    "75x128": {
+      "count": 2,
+      "bytes": 9596
+    },
+    "144x139": {
+      "count": 1,
+      "bytes": 9456
+    },
+    "136x146": {
+      "count": 1,
+      "bytes": 9424
+    },
+    "133x142": {
+      "count": 1,
+      "bytes": 9068
+    },
+    "139x136": {
+      "count": 1,
+      "bytes": 9052
+    },
+    "130x150": {
+      "count": 1,
+      "bytes": 9032
+    },
+    "234x83": {
+      "count": 1,
+      "bytes": 8948
+    },
+    "133x137": {
+      "count": 1,
+      "bytes": 8700
+    },
+    "136x136": {
+      "count": 1,
+      "bytes": 8680
+    },
+    "122x146": {
+      "count": 1,
+      "bytes": 8632
+    },
+    "160x113": {
+      "count": 1,
+      "bytes": 8448
+    },
+    "134x127": {
+      "count": 1,
+      "bytes": 8324
+    },
+    "127x137": {
+      "count": 1,
+      "bytes": 8316
+    },
+    "140x122": {
+      "count": 1,
+      "bytes": 8304
+    },
+    "121x140": {
+      "count": 1,
+      "bytes": 8300
+    },
+    "146x118": {
+      "count": 1,
+      "bytes": 8232
+    },
+    "128x64": {
+      "count": 2,
+      "bytes": 8212
+    },
+    "85x91": {
+      "count": 2,
+      "bytes": 8132
+    },
+    "128x127": {
+      "count": 1,
+      "bytes": 7984
+    },
+    "130x128": {
+      "count": 1,
+      "bytes": 7972
+    },
+    "129x132": {
+      "count": 1,
+      "bytes": 7968
+    },
+    "137x121": {
+      "count": 1,
+      "bytes": 7944
+    },
+    "142x118": {
+      "count": 1,
+      "bytes": 7916
+    },
+    "119x139": {
+      "count": 1,
+      "bytes": 7908
+    },
+    "256x64": {
+      "count": 1,
+      "bytes": 7800
+    },
+    "132x124": {
+      "count": 1,
+      "bytes": 7624
+    },
+    "113x143": {
+      "count": 1,
+      "bytes": 7528
+    },
+    "166x91": {
+      "count": 1,
+      "bytes": 7388
+    },
+    "138x110": {
+      "count": 1,
+      "bytes": 7228
+    },
+    "79x90": {
+      "count": 2,
+      "bytes": 7176
+    },
+    "107x139": {
+      "count": 1,
+      "bytes": 7148
+    },
+    "125x118": {
+      "count": 1,
+      "bytes": 6956
+    },
+    "126x115": {
+      "count": 1,
+      "bytes": 6952
+    },
+    "135x108": {
+      "count": 1,
+      "bytes": 6860
+    },
+    "106x135": {
+      "count": 1,
+      "bytes": 6860
+    },
+    "142x99": {
+      "count": 1,
+      "bytes": 6748
+    },
+    "80x80": {
+      "count": 2,
+      "bytes": 6724
+    },
+    "75x85": {
+      "count": 2,
+      "bytes": 6668
+    },
+    "130x103": {
+      "count": 1,
+      "bytes": 6552
+    },
+    "256x50": {
+      "count": 1,
+      "bytes": 6424
+    },
+    "256x49": {
+      "count": 1,
+      "bytes": 6412
+    },
+    "117x114": {
+      "count": 1,
+      "bytes": 6312
+    },
+    "119x113": {
+      "count": 1,
+      "bytes": 6312
+    },
+    "161x80": {
+      "count": 1,
+      "bytes": 6284
+    },
+    "160x84": {
+      "count": 1,
+      "bytes": 6280
+    },
+    "52x248": {
+      "count": 1,
+      "bytes": 6280
+    },
+    "64x93": {
+      "count": 2,
+      "bytes": 6072
+    },
+    "112x114": {
+      "count": 1,
+      "bytes": 6012
+    },
+    "118x105": {
+      "count": 1,
+      "bytes": 5996
+    },
+    "107x117": {
+      "count": 1,
+      "bytes": 5992
+    },
+    "110x110": {
+      "count": 1,
+      "bytes": 5988
+    },
+    "303x41": {
+      "count": 1,
+      "bytes": 5936
+    },
+    "126x98": {
+      "count": 1,
+      "bytes": 5928
+    },
+    "349x36": {
+      "count": 1,
+      "bytes": 5884
+    },
+    "161x76": {
+      "count": 1,
+      "bytes": 5836
+    },
+    "103x109": {
+      "count": 1,
+      "bytes": 5704
+    },
+    "32x32": {
+      "count": 7,
+      "bytes": 5536
+    },
+    "105x106": {
+      "count": 1,
+      "bytes": 5416
+    },
+    "107x108": {
+      "count": 1,
+      "bytes": 5412
+    },
+    "117x96": {
+      "count": 1,
+      "bytes": 5356
+    },
+    "126x86": {
+      "count": 1,
+      "bytes": 5276
+    },
+    "155x71": {
+      "count": 1,
+      "bytes": 5220
+    },
+    "107x100": {
+      "count": 1,
+      "bytes": 5132
+    },
+    "101x106": {
+      "count": 1,
+      "bytes": 5132
+    },
+    "100x103": {
+      "count": 1,
+      "bytes": 5120
+    },
+    "256x40": {
+      "count": 1,
+      "bytes": 5056
+    },
+    "67x67": {
+      "count": 2,
+      "bytes": 5048
+    },
+    "69x69": {
+      "count": 2,
+      "bytes": 5040
+    },
+    "83x123": {
+      "count": 1,
+      "bytes": 4924
+    },
+    "106x91": {
+      "count": 1,
+      "bytes": 4844
+    },
+    "98x98": {
+      "count": 1,
+      "bytes": 4844
+    },
+    "165x56": {
+      "count": 1,
+      "bytes": 4696
+    },
+    "75x58": {
+      "count": 2,
+      "bytes": 4624
+    },
+    "177x54": {
+      "count": 1,
+      "bytes": 4552
+    },
+    "92x93": {
+      "count": 1,
+      "bytes": 4348
+    },
+    "256x35": {
+      "count": 1,
+      "bytes": 4344
+    },
+    "62x66": {
+      "count": 2,
+      "bytes": 4320
+    },
+    "92x94": {
+      "count": 1,
+      "bytes": 4316
+    },
+    "93x92": {
+      "count": 1,
+      "bytes": 4312
+    },
+    "102x85": {
+      "count": 1,
+      "bytes": 4296
+    },
+    "109x78": {
+      "count": 1,
+      "bytes": 4192
+    },
+    "84x97": {
+      "count": 1,
+      "bytes": 4040
+    },
+    "153x51": {
+      "count": 1,
+      "bytes": 3972
+    },
+    "231x35": {
+      "count": 1,
+      "bytes": 3964
+    },
+    "234x36": {
+      "count": 1,
+      "bytes": 3960
+    },
+    "70x54": {
+      "count": 2,
+      "bytes": 3912
+    },
+    "112x71": {
+      "count": 1,
+      "bytes": 3864
+    },
+    "221x35": {
+      "count": 1,
+      "bytes": 3772
+    },
+    "99x76": {
+      "count": 1,
+      "bytes": 3768
+    },
+    "56x128": {
+      "count": 1,
+      "bytes": 3756
+    },
+    "105x71": {
+      "count": 1,
+      "bytes": 3672
+    },
+    "56x56": {
+      "count": 2,
+      "bytes": 3652
+    },
+    "90x84": {
+      "count": 1,
+      "bytes": 3596
+    },
+    "148x44": {
+      "count": 1,
+      "bytes": 3420
+    },
+    "75x90": {
+      "count": 1,
+      "bytes": 3360
+    },
+    "82x82": {
+      "count": 1,
+      "bytes": 3356
+    },
+    "73x86": {
+      "count": 1,
+      "bytes": 3336
+    },
+    "66x46": {
+      "count": 2,
+      "bytes": 3288
+    },
+    "126x54": {
+      "count": 1,
+      "bytes": 3252
+    },
+    "83x73": {
+      "count": 1,
+      "bytes": 3132
+    },
+    "93x62": {
+      "count": 1,
+      "bytes": 3056
+    },
+    "128x43": {
+      "count": 1,
+      "bytes": 3052
+    },
+    "92x62": {
+      "count": 1,
+      "bytes": 3028
+    },
+    "76x73": {
+      "count": 1,
+      "bytes": 2936
+    },
+    "78x78": {
+      "count": 1,
+      "bytes": 2932
+    },
+    "87x64": {
+      "count": 1,
+      "bytes": 2876
+    },
+    "10x485": {
+      "count": 1,
+      "bytes": 2824
+    },
+    "72x76": {
+      "count": 1,
+      "bytes": 2704
+    },
+    "84x63": {
+      "count": 1,
+      "bytes": 2704
+    },
+    "128x41": {
+      "count": 1,
+      "bytes": 2700
+    },
+    "55x40": {
+      "count": 2,
+      "bytes": 2692
+    },
+    "86x58": {
+      "count": 1,
+      "bytes": 2640
+    },
+    "88x58": {
+      "count": 1,
+      "bytes": 2636
+    },
+    "95x54": {
+      "count": 1,
+      "bytes": 2528
+    },
+    "99x48": {
+      "count": 1,
+      "bytes": 2420
+    },
+    "65x72": {
+      "count": 1,
+      "bytes": 2340
+    },
+    "69x57": {
+      "count": 1,
+      "bytes": 2144
+    },
+    "50x75": {
+      "count": 1,
+      "bytes": 2096
+    },
+    "42x40": {
+      "count": 2,
+      "bytes": 2020
+    },
+    "10x325": {
+      "count": 1,
+      "bytes": 1996
+    },
+    "62x60": {
+      "count": 1,
+      "bytes": 1988
+    },
+    "73x47": {
+      "count": 1,
+      "bytes": 1900
+    },
+    "55x55": {
+      "count": 1,
+      "bytes": 1860
+    },
+    "60x58": {
+      "count": 1,
+      "bytes": 1836
+    },
+    "56x58": {
+      "count": 1,
+      "bytes": 1828
+    },
+    "64x54": {
+      "count": 1,
+      "bytes": 1816
+    },
+    "55x56": {
+      "count": 1,
+      "bytes": 1816
+    },
+    "82x41": {
+      "count": 1,
+      "bytes": 1784
+    },
+    "70x43": {
+      "count": 1,
+      "bytes": 1780
+    },
+    "77x38": {
+      "count": 1,
+      "bytes": 1700
+    },
+    "56x52": {
+      "count": 1,
+      "bytes": 1672
+    },
+    "49x60": {
+      "count": 1,
+      "bytes": 1664
+    },
+    "46x66": {
+      "count": 1,
+      "bytes": 1648
+    },
+    "66x44": {
+      "count": 1,
+      "bytes": 1644
+    },
+    "52x52": {
+      "count": 1,
+      "bytes": 1508
+    },
+    "57x47": {
+      "count": 1,
+      "bytes": 1504
+    },
+    "61x40": {
+      "count": 1,
+      "bytes": 1472
+    },
+    "32x64": {
+      "count": 1,
+      "bytes": 1296
+    },
+    "66x34": {
+      "count": 1,
+      "bytes": 1280
+    },
+    "64x33": {
+      "count": 1,
+      "bytes": 1276
+    },
+    "53x39": {
+      "count": 1,
+      "bytes": 1244
+    },
+    "57x31": {
+      "count": 1,
+      "bytes": 1196
+    },
+    "36x51": {
+      "count": 1,
+      "bytes": 1100
+    },
+    "2x310": {
+      "count": 1,
+      "bytes": 1052
+    },
+    "42x42": {
+      "count": 1,
+      "bytes": 1008
+    },
+    "41x40": {
+      "count": 1,
+      "bytes": 1008
+    },
+    "48x34": {
+      "count": 1,
+      "bytes": 1004
+    },
+    "45x32": {
+      "count": 1,
+      "bytes": 996
+    },
+    "48x33": {
+      "count": 1,
+      "bytes": 996
+    },
+    "47x31": {
+      "count": 1,
+      "bytes": 980
+    },
+    "45x34": {
+      "count": 1,
+      "bytes": 980
+    },
+    "54x27": {
+      "count": 1,
+      "bytes": 936
+    },
+    "1x256": {
+      "count": 1,
+      "bytes": 932
+    },
+    "34x37": {
+      "count": 1,
+      "bytes": 908
+    },
+    "28x40": {
+      "count": 1,
+      "bytes": 800
+    },
+    "26x42": {
+      "count": 1,
+      "bytes": 784
+    },
+    "206x6": {
+      "count": 1,
+      "bytes": 776
+    },
+    "37x24": {
+      "count": 1,
+      "bytes": 684
+    },
+    "8x74": {
+      "count": 1,
+      "bytes": 648
+    },
+    "30x26": {
+      "count": 1,
+      "bytes": 640
+    },
+    "29x25": {
+      "count": 1,
+      "bytes": 640
+    },
+    "25x25": {
+      "count": 1,
+      "bytes": 624
+    },
+    "20x33": {
+      "count": 1,
+      "bytes": 620
+    },
+    "38x17": {
+      "count": 1,
+      "bytes": 548
+    },
+    "8x45": {
+      "count": 1,
+      "bytes": 500
+    },
+    "20x18": {
+      "count": 1,
+      "bytes": 420
+    },
+    "19x16": {
+      "count": 1,
+      "bytes": 416
+    },
+    "10x29": {
+      "count": 1,
+      "bytes": 396
+    },
+    "3x47": {
+      "count": 1,
+      "bytes": 360
+    },
+    "3x32": {
+      "count": 1,
+      "bytes": 336
+    },
+    "1x1": {
+      "count": 1,
+      "bytes": 252
+    }
+  },
+  "texture_mips": {
+    "1": {
+      "count": 693,
+      "bytes": 41397476
+    },
+    "9": {
+      "count": 1,
+      "bytes": 259660
+    },
+    "7": {
+      "count": 1,
+      "bytes": 22072
+    }
+  },
+  "texture_readable": {
+    "False": {
+      "count": 695,
+      "bytes": 41679208
+    }
+  },
+  "audio_formats": {
+    "PCM": {
+      "count": 54,
+      "bytes": 21222072
+    },
+    "Vorbis": {
+      "count": 7,
+      "bytes": 57436
+    }
+  },
+  "audio_frequencies": {
+    "32000": {
+      "count": 60,
+      "bytes": 21260780
+    },
+    "44100": {
+      "count": 1,
+      "bytes": 18728
+    }
+  },
+  "audio_channels": {
+    "2": {
+      "count": 60,
+      "bytes": 21260780
+    },
+    "1": {
+      "count": 1,
+      "bytes": 18728
+    }
+  },
+  "audio_load_types": {
+    "0": {
+      "count": 61,
+      "bytes": 21279508
+    }
+  },
+  "top_textures": [
+    {
+      "path_id": "1516916232814771450",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 220,
+      "byte_start": 10483288,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_10",
+      "m_Width": 2048,
+      "m_Height": 2048,
+      "m_CompleteImageSize": 1871424,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 21846128,
+        "size": 1871424
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 1871644,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_10/mapexplore_10.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 58.45,
+      "alpha_opaque_percent": 41.77,
+      "alpha_bbox": [
+        0,
+        0,
+        2048,
+        2048
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-4245586102035037825",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 228,
+      "byte_start": 5351216,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_start",
+      "m_Width": 1756,
+      "m_Height": 1756,
+      "m_CompleteImageSize": 1373584,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 10180656,
+        "size": 1373584
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 1373812,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_start/illus_mapexplore_start.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 72.16,
+      "alpha_opaque_percent": 69.58,
+      "alpha_bbox": [
+        0,
+        2,
+        1752,
+        1756
+      ],
+      "bbox_area_percent": 99.66
+    },
+    {
+      "path_id": "-706672219514800067",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 220,
+      "byte_start": 7867496,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_11",
+      "m_Width": 2027,
+      "m_Height": 1043,
+      "m_CompleteImageSize": 940992,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 18686240,
+        "size": 940992
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 941212,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_11/mapexplore_11.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 43.25,
+      "alpha_opaque_percent": 23.78,
+      "alpha_bbox": [
+        0,
+        1,
+        2026,
+        1043
+      ],
+      "bbox_area_percent": 99.85
+    },
+    {
+      "path_id": "-2347957505338242710",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 244,
+      "byte_start": 6847888,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sactx-0-2048x1024-ASTC 6x6-icon-75bd2dcd",
+      "m_Width": 2048,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 935712,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 15001648,
+        "size": 935712
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 935956,
+      "paths": [],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 51.5,
+      "alpha_opaque_percent": 44.6,
+      "alpha_bbox": [
+        0,
+        46,
+        1830,
+        1024
+      ],
+      "bbox_area_percent": 85.34
+    },
+    {
+      "path_id": "7827734616165050697",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 228,
+      "byte_start": 15166792,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "ui_secondary_progress_bg",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 36718848,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773572,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/ui_secondary_progress_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-3150376974011329969",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 6259944,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_task_bg3",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 12674432,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773568,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/mapexplore_task_bg3.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "5435924298354180223",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 13326136,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexploremash_img",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 31425520,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773568,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/mapexploremash_img.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "5816697587741621884",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 13547472,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "dreamRoad_start_bg",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 32624080,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773568,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/dreamroad_start_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "6572784067849093185",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 14096000,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "streak_mainwindow_bg",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 34600688,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773568,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/streak_mainwindow_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "8245121421277864572",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 15429816,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "kldk_art_book_panel",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 39021072,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773568,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/kldk_art_book_panel.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-6166809960611214170",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 220,
+      "byte_start": 3797720,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "streak_window_bg",
+      "m_Width": 1010,
+      "m_Height": 1714,
+      "m_CompleteImageSize": 773344,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 4999696,
+        "size": 773344
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 773564,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/oversize/streak_window_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.53,
+      "alpha_opaque_percent": 99.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1714
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "8056803849869353508",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 15283800,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_end",
+      "m_Width": 1288,
+      "m_Height": 1288,
+      "m_CompleteImageSize": 739600,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 37689456,
+        "size": 739600
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 739824,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_end/illus_mapexplore_end.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 62.48,
+      "alpha_opaque_percent": 54.48,
+      "alpha_bbox": [
+        0,
+        15,
+        1284,
+        1284
+      ],
+      "bbox_area_percent": 98.22
+    },
+    {
+      "path_id": "4370943866328534910",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 12583256,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_task_bg3",
+      "m_Width": 1010,
+      "m_Height": 1544,
+      "m_CompleteImageSize": 697632,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 29524672,
+        "size": 697632
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 697856,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/tasks/mission_center/mapexplore_task_bg3.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 99.47,
+      "alpha_opaque_percent": 99.42,
+      "alpha_bbox": [
+        0,
+        0,
+        1010,
+        1544
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-1580605644058579973",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 248,
+      "byte_start": 7327352,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sactx-0-1024x1024-ASTC 6x6-Sprites-4b74e6d3",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 16860496,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468104,
+      "paths": [],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 34.87,
+      "alpha_opaque_percent": 32.71,
+      "alpha_bbox": [
+        0,
+        322,
+        810,
+        1024
+      ],
+      "bbox_area_percent": 54.23
+    },
+    {
+      "path_id": "-7421187420290060663",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 2754408,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_3",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 2419680,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_3/mapexplore_bomb_3.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 52.03,
+      "alpha_opaque_percent": 23.46,
+      "alpha_bbox": [
+        0,
+        0,
+        1022,
+        1024
+      ],
+      "bbox_area_percent": 99.8
+    },
+    {
+      "path_id": "-7139088877612038705",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 2905520,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_8",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 3413984,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_8/illus_mapexplore_8.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 69.01,
+      "alpha_opaque_percent": 59.3,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-6062986237203727574",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 3873112,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_7",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 5891376,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_7/illus_mapexplore_7.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 67.35,
+      "alpha_opaque_percent": 60.67,
+      "alpha_bbox": [
+        0,
+        19,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 98.14
+    },
+    {
+      "path_id": "-5494340396378802940",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 4338528,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_5",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 6890784,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_5/mapexplore_bomb_5.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 51.13,
+      "alpha_opaque_percent": 23.36,
+      "alpha_bbox": [
+        0,
+        2,
+        1023,
+        1024
+      ],
+      "bbox_area_percent": 99.71
+    },
+    {
+      "path_id": "-1894123441527706575",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 7130480,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_1",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 16065312,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_1/mapexplore_bomb_1.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 52.17,
+      "alpha_opaque_percent": 23.66,
+      "alpha_bbox": [
+        0,
+        0,
+        1020,
+        1024
+      ],
+      "bbox_area_percent": 99.61
+    },
+    {
+      "path_id": "-1491910599548585662",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 7369960,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_9",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 17394800,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_9/illus_mapexplore_9.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 42.87,
+      "alpha_opaque_percent": 23.48,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "1928134487481556257",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 10679696,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_2",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 24647408,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_2/mapexplore_bomb_2.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 46.99,
+      "alpha_opaque_percent": 22.9,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "4250946877460052703",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 12517096,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_olivia",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 29014848,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_olivia/mapexplore_olivia.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 62.13,
+      "alpha_opaque_percent": 47.27,
+      "alpha_bbox": [
+        0,
+        1,
+        1023,
+        1024
+      ],
+      "bbox_area_percent": 99.8
+    },
+    {
+      "path_id": "6018523609325699610",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 13664336,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_coconut",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 33464336,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_coconut/mapexplore_coconut.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 52.64,
+      "alpha_opaque_percent": 48.8,
+      "alpha_bbox": [
+        0,
+        0,
+        1022,
+        1024
+      ],
+      "bbox_area_percent": 99.8
+    },
+    {
+      "path_id": "8219561971192627846",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 15415000,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_4",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 38553216,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_4/mapexplore_bomb_4.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 51.44,
+      "alpha_opaque_percent": 23.65,
+      "alpha_bbox": [
+        0,
+        0,
+        1020,
+        1024
+      ],
+      "bbox_area_percent": 99.61
+    },
+    {
+      "path_id": "-6241810744944184553",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 220,
+      "byte_start": 3683088,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_end",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 4531056,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468076,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_end/mapexplore_end.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 55.14,
+      "alpha_opaque_percent": 39.26,
+      "alpha_bbox": [
+        0,
+        0,
+        1023,
+        1024
+      ],
+      "bbox_area_percent": 99.9
+    },
+    {
+      "path_id": "991501948129011734",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 216,
+      "byte_start": 9965120,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_5",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 21070224,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468072,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_5/mapexplore_5.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 57.52,
+      "alpha_opaque_percent": 40.15,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "1552530483230083856",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 216,
+      "byte_start": 10505880,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "masktemplate",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 23743216,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468072,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/streak/masktemplate.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 100.0,
+      "alpha_opaque_percent": 100.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "7609555323569247938",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 216,
+      "byte_start": 15052792,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_4",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 36162992,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468072,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_4/mapexplore_4.png"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 59.65,
+      "alpha_opaque_percent": 42.93,
+      "alpha_bbox": [
+        0,
+        2,
+        1016,
+        1024
+      ],
+      "bbox_area_percent": 99.02
+    },
+    {
+      "path_id": "2832659306104913017",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 212,
+      "byte_start": 11212640,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map10",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 26593776,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468068,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map10.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 100.0,
+      "alpha_opaque_percent": 100.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-8580996853994334087",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 1350984,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map7",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 371536,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map7.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 100.0,
+      "alpha_opaque_percent": 100.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-8360069399595289520",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 1526680,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map6",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 944368,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map6.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 100.0,
+      "alpha_opaque_percent": 100.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-4751531714599738652",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 4852672,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map3",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 8529424,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map3.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6",
+      "alpha_nonzero_percent": 100.0,
+      "alpha_opaque_percent": 100.0,
+      "alpha_bbox": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "bbox_area_percent": 100.0
+    },
+    {
+      "path_id": "-4519840201912237191",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 5234504,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map4",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 9442304,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map4.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "-4210623977773793785",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 5381880,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map9",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 11589888,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map9.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "4097808316402973694",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 12421656,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map5",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 28489296,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map5.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "8979600376223910095",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 208,
+      "byte_start": 15843176,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "map8",
+      "m_Width": 1024,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 467856,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 40839152,
+        "size": 467856
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 468064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/worldsprites/map8.jpg"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "5017550286322143063",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 228,
+      "byte_start": 13044992,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "ui_secondary_confirm_bg",
+      "m_Width": 1010,
+      "m_Height": 874,
+      "m_CompleteImageSize": 394784,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 30490624,
+        "size": 394784
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 395012,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/board/collect/ui_secondary_confirm_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "-4611329042829713227",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 216,
+      "byte_start": 4930664,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_2",
+      "m_Width": 801,
+      "m_Height": 985,
+      "m_CompleteImageSize": 353760,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 9049168,
+        "size": 353760
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 353976,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_2/mapexplore_2.png"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "1767362675647934203",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 224,
+      "byte_start": 10602336,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_board_bg",
+      "m_Width": 746,
+      "m_Height": 1024,
+      "m_CompleteImageSize": 342000,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 24274992,
+        "size": 342000
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 342224,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/common/mapexplore_board_bg.png"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    },
+    {
+      "path_id": "-5244527483794568087",
+      "type": "Texture2D",
+      "class_id": 28,
+      "serialized_bytes": 228,
+      "byte_start": 4533560,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexploremash_start_img",
+      "m_Width": 904,
+      "m_Height": 844,
+      "m_CompleteImageSize": 340656,
+      "m_TextureFormat": 50,
+      "m_MipCount": 1,
+      "m_IsReadable": false,
+      "m_ImageCount": 1,
+      "m_TextureDimension": 2,
+      "m_ColorSpace": 1,
+      "m_StreamingMipmaps": false,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+        "offset": 7665072,
+        "size": 340656
+      },
+      "inline_payload_bytes": 0,
+      "logical_bytes": 340884,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/sprites/smash/mapexploremash_start_img.png"
+      ],
+      "format_name": "ASTC_RGB_6x6"
+    }
+  ],
+  "audio": [
+    {
+      "path_id": "-2103249136898851891",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 6974520,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_HalloweenBGM",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 64.58399963378906,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 6167296,
+        "size": 8266880
+      },
+      "logical_bytes": 8267052,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_halloweenbgm.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.02
+    },
+    {
+      "path_id": "6404193849018395260",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 13950784,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_DarkCorridor_3",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 8.279999732971191,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 18766144,
+        "size": 1059968
+      },
+      "logical_bytes": 1060140,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_darkcorridor_3.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.12
+    },
+    {
+      "path_id": "-968976507395144319",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 7678528,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_DarkCorridor_1",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 5.435999870300293,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 14586368,
+        "size": 695936
+      },
+      "logical_bytes": 696108,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_darkcorridor_1.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.19
+    },
+    {
+      "path_id": "-7503819874093784591",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 2696968,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_DarkCorridor_2",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 4.932000160217285,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 872448,
+        "size": 631424
+      },
+      "logical_bytes": 631596,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_darkcorridor_2.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.21
+    },
+    {
+      "path_id": "-5761485846961255134",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 4039192,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxDiscover",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.996000051498413,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 2942336,
+        "size": 511616
+      },
+      "logical_bytes": 511780,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxdiscover.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.26
+    },
+    {
+      "path_id": "-4001740278083683342",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 5529104,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_MagicBridgeBuild",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.563999891281128,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 3813760,
+        "size": 456320
+      },
+      "logical_bytes": 456496,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_magicbridgebuild.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.29
+    },
+    {
+      "path_id": "-7240408638486007324",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 2860240,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_InjuredCardRepair",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.5280001163482666,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 2153984,
+        "size": 451712
+      },
+      "logical_bytes": 451888,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_injuredcardrepair.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.29
+    },
+    {
+      "path_id": "-8677197296068646799",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 1302832,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxTreasureFound",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.4200000762939453,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 405888,
+        "size": 437888
+      },
+      "logical_bytes": 438056,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxtreasurefound.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.3
+    },
+    {
+      "path_id": "6836384193666038663",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 14265824,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_BatBomb",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.3480000495910645,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 19826112,
+        "size": 428672
+      },
+      "logical_bytes": 428840,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_batbomb.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.31
+    },
+    {
+      "path_id": "8876497096528411749",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 15754576,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_MagicStoneSlabMove",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.131999969482422,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 20868160,
+        "size": 401024
+      },
+      "logical_bytes": 401200,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_magicstoneslabmove.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.33
+    },
+    {
+      "path_id": "7542009405463283749",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 14998536,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_CastleGateOpen",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 3.131999969482422,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 20370240,
+        "size": 401024
+      },
+      "logical_bytes": 401196,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_castlegateopen.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.33
+    },
+    {
+      "path_id": "-7317898307872297537",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 2834600,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxScenesSwitch",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.808000087738037,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 1660672,
+        "size": 359552
+      },
+      "logical_bytes": 359720,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxscenesswitch.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.36
+    },
+    {
+      "path_id": "3831815389117915009",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 12298944,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxHotSpotFinishOrdinary",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.700000047683716,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 18189760,
+        "size": 345728
+      },
+      "logical_bytes": 345904,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxhotspotfinishordinary.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.38
+    },
+    {
+      "path_id": "-2358839673489892941",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 6845536,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxBoardObstacleFly1",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.6640000343322754,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 5609472,
+        "size": 341120
+      },
+      "logical_bytes": 341292,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxboardobstaclefly1.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.38
+    },
+    {
+      "path_id": "-3911856810461675709",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 5633656,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxOpenRandomBox",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.628000020980835,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 4290816,
+        "size": 336512
+      },
+      "logical_bytes": 336680,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxopenrandombox.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.39
+    },
+    {
+      "path_id": "-3499299090973229240",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 6016504,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxItemUnlock",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.447999954223633,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 5069952,
+        "size": 313472
+      },
+      "logical_bytes": 313640,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxitemunlock.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.42
+    },
+    {
+      "path_id": "-3518064122167912376",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 6007904,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_PetCat",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.2320001125335693,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 4784128,
+        "size": 285824
+      },
+      "logical_bytes": 285988,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_petcat.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.46
+    },
+    {
+      "path_id": "-26475205985791643",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 8559616,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxCommonRewardWindow",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.196000099182129,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 15609728,
+        "size": 281216
+      },
+      "logical_bytes": 281392,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxcommonrewardwindow.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.47
+    },
+    {
+      "path_id": "-967740712453387344",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 7678784,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxBoardScroll",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.0880000591278076,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 15282304,
+        "size": 267392
+      },
+      "logical_bytes": 267560,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxboardscroll.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.49
+    },
+    {
+      "path_id": "2692488918309512753",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 11138616,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxBuildFinish",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.052000045776367,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17730208,
+        "size": 262784
+      },
+      "logical_bytes": 262952,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxbuildfinish.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.5
+    },
+    {
+      "path_id": "2436914502965083294",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 10995136,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeCollectDiamond",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.944000005722046,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17112352,
+        "size": 248960
+      },
+      "logical_bytes": 249136,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergecollectdiamond.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.53
+    },
+    {
+      "path_id": "1690969838388465815",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 10558336,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeBubbleOpen",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.6920000314712524,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16891904,
+        "size": 216704
+      },
+      "logical_bytes": 216876,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergebubbleopen.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.61
+    },
+    {
+      "path_id": "2595851523328051436",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 11109088,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeCollectCoins",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.6920000314712524,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17361312,
+        "size": 216704
+      },
+      "logical_bytes": 216876,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergecollectcoins.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.61
+    },
+    {
+      "path_id": "-2279721453109558487",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 6864784,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxBuffReward",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.6920000314712524,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 5950592,
+        "size": 216704
+      },
+      "logical_bytes": 216872,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxbuffreward.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.61
+    },
+    {
+      "path_id": "3542563951816827256",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 12125936,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxHammerHit",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.5119999647140503,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17996096,
+        "size": 193664
+      },
+      "logical_bytes": 193828,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxhammerhit.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.68
+    },
+    {
+      "path_id": "-5898140804543924531",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 3963152,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_SpiderWebClear",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.440000057220459,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 2605696,
+        "size": 184448
+      },
+      "logical_bytes": 184620,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_spiderwebclear.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.71
+    },
+    {
+      "path_id": "512178369775055169",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 9594256,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxSandBreak",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.4040000438690186,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16043136,
+        "size": 179840
+      },
+      "logical_bytes": 180004,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxsandbreak.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.73
+    },
+    {
+      "path_id": "-5752282609126703267",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 4041080,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_GuardBananaSlip",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.3680000305175781,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 3453952,
+        "size": 175232
+      },
+      "logical_bytes": 175408,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_guardbananaslip.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.75
+    },
+    {
+      "path_id": "-7388899147945389607",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 2765952,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxShoppingBreakShow",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.2239999771118164,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 1503872,
+        "size": 156800
+      },
+      "logical_bytes": 156972,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxshoppingbreakshow.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.84
+    },
+    {
+      "path_id": "-3605902326688097002",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 5935992,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxRewardCollect",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.2239999771118164,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 4627328,
+        "size": 156800
+      },
+      "logical_bytes": 156968,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxrewardcollect.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.84
+    },
+    {
+      "path_id": "-9124105628757744137",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 1001904,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv9",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 0,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv9.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "-5817557474759090025",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 4001680,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv8",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 2790144,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv8.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "-2494052938351701822",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 6791368,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv4",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 5457280,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv4.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "-1608071196666262556",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 7315424,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv2",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 14434176,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv2.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "12219313276684929",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 9190560,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv6",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 15890944,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv6.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "1152643009174958596",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 10080032,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv7",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16296832,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv7.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "2689743922281292964",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 11138120,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv3",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17578016,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv3.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "4065084089326262482",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 12383936,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergelv5",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.187999963760376,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 18535488,
+        "size": 152192
+      },
+      "logical_bytes": 152356,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergelv5.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.86
+    },
+    {
+      "path_id": "1553623922640691656",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 10506432,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeCollectEnergy",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.0440000295639038,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16647424,
+        "size": 133760
+      },
+      "logical_bytes": 133936,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergecollectenergy.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.98
+    },
+    {
+      "path_id": "-7253696779560224905",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 2857568,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxItemSpeedUp",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.0440000295639038,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 2020224,
+        "size": 133760
+      },
+      "logical_bytes": 133928,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxitemspeedup.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1024.98
+    },
+    {
+      "path_id": "-8773973896984485667",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 180,
+      "byte_start": 1230912,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeCollectExperience",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.0080000162124634,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 276736,
+        "size": 129152
+      },
+      "logical_bytes": 129332,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergecollectexperience.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.02
+    },
+    {
+      "path_id": "-8883249093139988676",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 1153472,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxRewardCrush",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.972000002861023,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 152192,
+        "size": 124544
+      },
+      "logical_bytes": 124712,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxrewardcrush.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.05
+    },
+    {
+      "path_id": "1634924213170024914",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 10549208,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxWindowPop",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.8640000224113464,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16781184,
+        "size": 110720
+      },
+      "logical_bytes": 110884,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxwindowpop.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.19
+    },
+    {
+      "path_id": "1235365021063782904",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 10105224,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMapExploreShellOpen",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7919999957084656,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16449024,
+        "size": 101504
+      },
+      "logical_bytes": 101680,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmapexploreshellopen.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.29
+    },
+    {
+      "path_id": "8230022390636915878",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 15426112,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeBubbleSpawn",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7559999823570251,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 20771264,
+        "size": 96896
+      },
+      "logical_bytes": 97068,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergebubblespawn.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.35
+    },
+    {
+      "path_id": "6946245002300034071",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 14311248,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxDialoguePop",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7559999823570251,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 20254784,
+        "size": 96896
+      },
+      "logical_bytes": 97064,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxdialoguepop.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.35
+    },
+    {
+      "path_id": "1411721555756586330",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 10397728,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "scene_1_drop",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7559999823570251,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16550528,
+        "size": 96896
+      },
+      "logical_bytes": 97060,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/scene_1_drop.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.35
+    },
+    {
+      "path_id": "-5396498258149302461",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 4405952,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxCardFly",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7200000286102295,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 3629184,
+        "size": 92288
+      },
+      "logical_bytes": 92452,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxcardfly.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.42
+    },
+    {
+      "path_id": "-4024303378368206416",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 5511472,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfxSandBreak",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7200000286102295,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 3721472,
+        "size": 92288
+      },
+      "logical_bytes": 92452,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sfxsandbreak.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.42
+    },
+    {
+      "path_id": "6273283982493220952",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 13858880,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxEnergyCrush",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.6119999885559082,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 18687680,
+        "size": 78464
+      },
+      "logical_bytes": 78632,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxenergycrush.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.67
+    },
+    {
+      "path_id": "-3293716368587943242",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 6150104,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeSpawnManual",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.5759999752044678,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 5383424,
+        "size": 73856
+      },
+      "logical_bytes": 74028,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergespawnmanual.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.78
+    },
+    {
+      "path_id": "990785824673939615",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 9964896,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxMergeSpawnManual2",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.5759999752044678,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 16222976,
+        "size": 73856
+      },
+      "logical_bytes": 74028,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxmergespawnmanual2.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1025.78
+    },
+    {
+      "path_id": "-227992290513860214",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 8234608,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxColdingClick",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.46799999475479126,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 15549696,
+        "size": 60032
+      },
+      "logical_bytes": 60200,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxcoldingclick.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 1026.19
+    },
+    {
+      "path_id": "-3928552394007400125",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 5623176,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Sound_BatBomb2",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 2.9519999027252197,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 4270080,
+        "size": 20736
+      },
+      "logical_bytes": 20904,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sound_batbomb2.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 56.2
+    },
+    {
+      "path_id": "7300456455792648843",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 14499992,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "SfxButtonClick",
+      "m_Channels": 1,
+      "m_Frequency": 44100,
+      "m_Length": 0.20897959172725677,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 0,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 20351680,
+        "size": 18560
+      },
+      "logical_bytes": 18728,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/sfxbuttonclick.mp3"
+      ],
+      "format_name": "PCM",
+      "average_kbps": 710.5
+    },
+    {
+      "path_id": "-8168578257473497599",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 1670384,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sfx_buff_reward",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.5839999914169312,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 856064,
+        "size": 11520
+      },
+      "logical_bytes": 11688,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audios/sfx_buff_reward.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 58.18
+    },
+    {
+      "path_id": "-8300812733964656025",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 176,
+      "byte_start": 1569744,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Merge_BattlePass_unlock",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 1.3680000305175781,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 846240,
+        "size": 9824
+      },
+      "logical_bytes": 10000,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/merge_battlepass_unlock.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 57.45
+    },
+    {
+      "path_id": "-7542365376110006060",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 168,
+      "byte_start": 2684160,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Merge_Pass_claim",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.7919999957084656,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 867584,
+        "size": 4864
+      },
+      "logical_bytes": 5032,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/merge_pass_claim.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 49.13
+    },
+    {
+      "path_id": "2189721041358035518",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 172,
+      "byte_start": 10807840,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "Merge_Pass_locked",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.46799999475479126,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17108608,
+        "size": 3744
+      },
+      "logical_bytes": 3916,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/audio/merge_pass_locked.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 64.0
+    },
+    {
+      "path_id": "3358619816261360792",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 11874464,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bubbleShow",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.6119999885559082,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 17992992,
+        "size": 3104
+      },
+      "logical_bytes": 3268,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/journeyui/audio/bubbleshow.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 40.58
+    },
+    {
+      "path_id": "-8675060454487987078",
+      "type": "AudioClip",
+      "class_id": 83,
+      "serialized_bytes": 164,
+      "byte_start": 1310752,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bubbleOver",
+      "m_Channels": 2,
+      "m_Frequency": 32000,
+      "m_Length": 0.25200000405311584,
+      "m_LoadType": 0,
+      "m_CompressionFormat": 1,
+      "m_BitsPerSample": 16,
+      "m_Stream": null,
+      "stream": {
+        "path": "archive:/CAB-e4ac248f686234728cc778eb3ff0bac9/CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+        "offset": 843776,
+        "size": 2464
+      },
+      "logical_bytes": 2628,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/journeyui/audio/bubbleover.mp3"
+      ],
+      "format_name": "Vorbis",
+      "average_kbps": 78.22
+    }
+  ],
+  "text_assets": [
+    {
+      "path_id": "-7913266746634819886",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 572632,
+      "byte_start": 1825768,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_10.skel",
+      "logical_bytes": 572632,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_10/mapexplore_10.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "7344026744275815619",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 366572,
+      "byte_start": 14513952,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_11",
+      "logical_bytes": 366572,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_11/mapexplore_11.json"
+      ]
+    },
+    {
+      "path_id": "2941289656442577150",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 307236,
+      "byte_start": 11266160,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_olivia.skel",
+      "logical_bytes": 307236,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_olivia/mapexplore_olivia.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-4521385545657849493",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 236764,
+      "byte_start": 4997672,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_1",
+      "logical_bytes": 236764,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_1/mapexplore_1.json"
+      ]
+    },
+    {
+      "path_id": "-2591752494753264375",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 100924,
+      "byte_start": 6628912,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_end",
+      "logical_bytes": 100924,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_end/illus_mapexplore_end.json"
+      ]
+    },
+    {
+      "path_id": "1255509465998365490",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 92400,
+      "byte_start": 10114672,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "px_halloween_mapExplore_cat",
+      "logical_bytes": 92400,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/px_halloween_mapexplore_cat/px_halloween_mapexplore_cat.json"
+      ]
+    },
+    {
+      "path_id": "-6925136557406192052",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 91096,
+      "byte_start": 3064344,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_3.skel",
+      "logical_bytes": 91096,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_3/mapexplore_bomb_3.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-91558567911988069",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 90884,
+      "byte_start": 8428912,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_2.skel",
+      "logical_bytes": 90884,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_2/mapexplore_bomb_2.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-3815869959823316180",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 90516,
+      "byte_start": 5708432,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_1.skel",
+      "logical_bytes": 90516,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_1/mapexplore_bomb_1.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "1355113147968476693",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 90404,
+      "byte_start": 10247752,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_3",
+      "logical_bytes": 90404,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_3/mapexplore_3.json"
+      ]
+    },
+    {
+      "path_id": "-608711247226081398",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 83544,
+      "byte_start": 7917000,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_6.skel",
+      "logical_bytes": 83544,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_6/mapexplore_6.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-222407630822606319",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 72940,
+      "byte_start": 8235216,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bigfoot_mapexplore_endless",
+      "logical_bytes": 72940,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/bigfoot_mapexplore_endless/bigfoot_mapexplore_endless.json"
+      ]
+    },
+    {
+      "path_id": "-6595899289000798616",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 71564,
+      "byte_start": 3417040,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_5.skel",
+      "logical_bytes": 71564,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_5/mapexplore_bomb_5.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "3377869497058555497",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 71392,
+      "byte_start": 11878080,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_4.skel",
+      "logical_bytes": 71392,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_4/mapexplore_bomb_4.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-6181809962942832128",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 65036,
+      "byte_start": 3730232,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_coconut.skel",
+      "logical_bytes": 65036,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_coconut/mapexplore_coconut.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "3502087200194515638",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 50080,
+      "byte_start": 12060936,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_end.skel",
+      "logical_bytes": 50080,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_end/mapexplore_end.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-106869213358385802",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 44772,
+      "byte_start": 8375296,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_5.skel",
+      "logical_bytes": 44772,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_5/mapexplore_5.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "512246445110380311",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 43668,
+      "byte_start": 9594424,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_start",
+      "logical_bytes": 43668,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_start/illus_mapexplore_start.json"
+      ]
+    },
+    {
+      "path_id": "-5128080778873221904",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 35628,
+      "byte_start": 4619160,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_ghost",
+      "logical_bytes": 35628,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_ghost/mapexplore_ghost.json"
+      ]
+    },
+    {
+      "path_id": "6084319959062696002",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 27380,
+      "byte_start": 13710800,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_4.skel",
+      "logical_bytes": 27380,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_4/mapexplore_4.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-247243638217862319",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 27320,
+      "byte_start": 8176600,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sticker.skel",
+      "logical_bytes": 27320,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/sticker/sticker.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-2977397732435933001",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 21088,
+      "byte_start": 6365256,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_9.skel",
+      "logical_bytes": 21088,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_9/illus_mapexplore_9.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "168581405964482426",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 20848,
+      "byte_start": 9297120,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_2",
+      "logical_bytes": 20848,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_2/mapexplore_2.json"
+      ]
+    },
+    {
+      "path_id": "-3833450041090709975",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 17160,
+      "byte_start": 5674296,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bao.skel",
+      "logical_bytes": 17160,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/journeyui/spines/bao/bao.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "677456722901979356",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 8400,
+      "byte_start": 9724896,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mpx_halloween_mapExplore_door",
+      "logical_bytes": 8400,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mpx_halloween_mapexplore_door/mpx_halloween_mapexplore_door.json"
+      ]
+    },
+    {
+      "path_id": "-3819683600440837028",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 8316,
+      "byte_start": 5699912,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_8.skel",
+      "logical_bytes": 8316,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_8/illus_mapexplore_8.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-9186027454280298442",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 5016,
+      "byte_start": 965384,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_7.skel",
+      "logical_bytes": 5016,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_7/mapexplore_7.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "4116118832829942823",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 4836,
+      "byte_start": 12446144,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_10.atlas",
+      "logical_bytes": 4836,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_10/mapexplore_10.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "931622206971000820",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 4684,
+      "byte_start": 9913000,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_olivia.atlas",
+      "logical_bytes": 4684,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_olivia/mapexplore_olivia.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "3761550753741373091",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 4532,
+      "byte_start": 12268728,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_7.skel",
+      "logical_bytes": 4532,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_7/illus_mapexplore_7.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "1950621051962431513",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 3724,
+      "byte_start": 10692312,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_11.atlas",
+      "logical_bytes": 3724,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_11/mapexplore_11.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "2360572450585722490",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 3532,
+      "byte_start": 10944152,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_5.atlas",
+      "logical_bytes": 3532,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_5/mapexplore_bomb_5.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-1173296431714255783",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 3508,
+      "byte_start": 7570408,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_3.atlas",
+      "logical_bytes": 3508,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_3/mapexplore_bomb_3.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-8740880862643768762",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 3436,
+      "byte_start": 1260112,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_4.atlas",
+      "logical_bytes": 3436,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_4/mapexplore_bomb_4.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-2798256037766097221",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 3392,
+      "byte_start": 6508536,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_1.atlas",
+      "logical_bytes": 3392,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_1/mapexplore_bomb_1.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "6264345531163604899",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 2960,
+      "byte_start": 13853736,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_coconut.atlas",
+      "logical_bytes": 2960,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_coconut/mapexplore_coconut.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-3646675374611834257",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 2768,
+      "byte_start": 5916856,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_5.atlas",
+      "logical_bytes": 2768,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_5/mapexplore_5.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "3882295464452022239",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 2636,
+      "byte_start": 12317336,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_bomb_2.atlas",
+      "logical_bytes": 2636,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_bomb_2/mapexplore_bomb_2.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-2707158156994369614",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 2348,
+      "byte_start": 6546792,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapExploreSmash.skel",
+      "logical_bytes": 2348,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexploresmash/mapexploresmash.skel.bytes"
+      ]
+    },
+    {
+      "path_id": "-7772025761324765019",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1996,
+      "byte_start": 2477552,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_end.atlas",
+      "logical_bytes": 1996,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_end/illus_mapexplore_end.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-7210740436671485442",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1908,
+      "byte_start": 2870728,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_9.atlas",
+      "logical_bytes": 1908,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_9/illus_mapexplore_9.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-5409634156289380138",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1876,
+      "byte_start": 4393960,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bigfoot_mapexplore_endless.atlas",
+      "logical_bytes": 1876,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/bigfoot_mapexplore_endless/bigfoot_mapexplore_endless.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "2324216926115802560",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1560,
+      "byte_start": 10919720,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_6.atlas",
+      "logical_bytes": 1560,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_6/mapexplore_6.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-300423495276847245",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1420,
+      "byte_start": 8153168,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_end.atlas",
+      "logical_bytes": 1420,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_end/mapexplore_end.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "8724250795063055775",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1316,
+      "byte_start": 15685752,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_4.atlas",
+      "logical_bytes": 1316,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_4/mapexplore_4.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-3084374697137642858",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 1212,
+      "byte_start": 6308152,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_1.atlas",
+      "logical_bytes": 1212,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_1/mapexplore_1.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-4833654531284091449",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 972,
+      "byte_start": 4819560,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_8.atlas",
+      "logical_bytes": 972,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_8/illus_mapexplore_8.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-1589142693725153794",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 912,
+      "byte_start": 7325296,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_start.atlas",
+      "logical_bytes": 912,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_start/illus_mapexplore_start.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "827091462718430101",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 876,
+      "byte_start": 9845712,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_ghost.atlas",
+      "logical_bytes": 876,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_ghost/mapexplore_ghost.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "7037597545811001017",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 756,
+      "byte_start": 14386192,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "illus_mapexplore_7.atlas",
+      "logical_bytes": 756,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/illus_mapexplore_7/illus_mapexplore_7.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-3924604838434984028",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 584,
+      "byte_start": 5631512,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mpx_halloween_mapExplore_door.atlas",
+      "logical_bytes": 584,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mpx_halloween_mapexplore_door/mpx_halloween_mapexplore_door.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "3584729523197561375",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 572,
+      "byte_start": 12141960,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "px_halloween_mapExplore_cat.atlas",
+      "logical_bytes": 572,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/px_halloween_mapexplore_cat/px_halloween_mapexplore_cat.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "2433065424503259088",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 564,
+      "byte_start": 10994040,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_3.atlas",
+      "logical_bytes": 564,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_3/mapexplore_3.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "-1377164834100849435",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 492,
+      "byte_start": 7433008,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_2.atlas",
+      "logical_bytes": 492,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_2/mapexplore_2.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "1596379847405627283",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 324,
+      "byte_start": 10544256,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "sticker.atlas",
+      "logical_bytes": 324,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/sticker/sticker.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "1619645763592024198",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 256,
+      "byte_start": 10546912,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "bao.atlas",
+      "logical_bytes": 256,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/journeyui/spines/bao/bao.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "5880640665277117257",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 188,
+      "byte_start": 13584544,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapexplore_7.atlas",
+      "logical_bytes": 188,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexplore_7/mapexplore_7.atlas.txt"
+      ]
+    },
+    {
+      "path_id": "2802614076372854826",
+      "type": "TextAsset",
+      "class_id": 49,
+      "serialized_bytes": 152,
+      "byte_start": 11178544,
+      "assets_file": "CAB-e4ac248f686234728cc778eb3ff0bac9",
+      "name": "mapExploreSmash.atlas",
+      "logical_bytes": 152,
+      "paths": [
+        "assets/hotassets/hotres/download/halloweenmapexplore/packbase/spine/mapexploresmash/mapexploresmash.atlas.txt"
+      ]
+    }
+  ],
+  "container_extensions": {
+    ".anim": 131,
+    ".controller": 67,
+    ".mp3": 61,
+    ".asset": 62,
+    ".mat": 170,
+    ".png": 1244,
+    ".prefab": 237,
+    ".shader": 20,
+    ".txt": 29,
+    ".bytes": 19,
+    ".json": 10,
+    ".spriteatlasv2": 1,
+    ".jpg": 20
+  },
+  "container_directory_sample": {
+    "assets/hotassets/hotres/download/halloweenmapexplore": 2071
+  },
+  "dependencies": [
+    [
+      "default_commonatlas",
+      "default_fonts",
+      "default_guide",
+      "default_spritefonts",
+      "game_common",
+      "game_textureandmaterials",
+      "poptipview_packbase",
+      "scenemainbtns_packbase"
+    ]
+  ],
+  "externals": [
+    "archive:/CAB-ac8a9860aa9ed281d1111d251ab10927/CAB-ac8a9860aa9ed281d1111d251ab10927",
+    "Resources/unity_builtin_extra",
+    "archive:/CAB-4b9de44035147fcd1201efcb420457e4/CAB-4b9de44035147fcd1201efcb420457e4",
+    "archive:/CAB-372c298ecfed564c6fd40cbf07f992e2/CAB-372c298ecfed564c6fd40cbf07f992e2",
+    "archive:/CAB-144ab8337c5066e7091d2dad40c62e15/CAB-144ab8337c5066e7091d2dad40c62e15",
+    "Library/unity default resources",
+    "archive:/CAB-54d360ad205920f5e6cc3b0ce12751cc/CAB-54d360ad205920f5e6cc3b0ce12751cc",
+    "archive:/CAB-3d0d6b151a2ea9763b01a7a291147b9e/CAB-3d0d6b151a2ea9763b01a7a291147b9e",
+    "archive:/CAB-60093204fb7d973f3306174c6263bf36/CAB-60093204fb7d973f3306174c6263bf36",
+    "archive:/CAB-9ccb55582dfb2cd088d45f0bc5b53b34/CAB-9ccb55582dfb2cd088d45f0bc5b53b34"
+  ],
+  "errors": [],
+  "duplicate_texture_groups": [
+    {
+      "names": [
+        "mapexplore_task_bg3",
+        "kldk_art_book_panel"
+      ],
+      "path_ids": [
+        "-3150376974011329969",
+        "8245121421277864572"
+      ],
+      "count": 2,
+      "payload_bytes_each": 773344,
+      "redundant_payload_bytes": 773344
+    },
+    {
+      "names": [
+        "dreamRoad_start_bg",
+        "streak_window_bg"
+      ],
+      "path_ids": [
+        "5816697587741621884",
+        "-6166809960611214170"
+      ],
+      "count": 2,
+      "payload_bytes_each": 773344,
+      "redundant_payload_bytes": 773344
+    },
+    {
+      "names": [
+        "halloweenMapExplore_tr_ob_key_1",
+        "halloweenMapExplore_tr_ob_key_1"
+      ],
+      "path_ids": [
+        "-633861399873035200",
+        "5851027150244233643"
+      ],
+      "count": 2,
+      "payload_bytes_each": 40704,
+      "redundant_payload_bytes": 40704
+    },
+    {
+      "names": [
+        "t_td_8_uncompressed_3_-2366350674800744658",
+        "t_td_8_uncompressed_3_-2366350674800744658"
+      ],
+      "path_ids": [
+        "-3436941973051756542",
+        "7813947825057046335"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "t_spot_002_-6662594306571677351",
+        "t_spot_002_-6662594306571677351"
+      ],
+      "path_ids": [
+        "2882680159454162253",
+        "6272716203785744699"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mapexplore_task_icon_star",
+        "mapexplore_task_icon_star"
+      ],
+      "path_ids": [
+        "-3101193972243080259",
+        "1295533053765748912"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_3_1",
+        "mpx_halloween_sub_3_1"
+      ],
+      "path_ids": [
+        "-8936152676017424512",
+        "2619320074509787328"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_5",
+        "mpx_halloween_sub_1_5"
+      ],
+      "path_ids": [
+        "-7080494079611315780",
+        "-5470313817819466598"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_8",
+        "mpx_halloween_sub_1_8"
+      ],
+      "path_ids": [
+        "-6729674464015246083",
+        "8487305304790578001"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_4",
+        "mpx_halloween_sub_1_4"
+      ],
+      "path_ids": [
+        "-5575772064814369250",
+        "5622726678314688231"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_1",
+        "mpx_halloween_sub_1_1"
+      ],
+      "path_ids": [
+        "-5374921467529324450",
+        "-3066110283477664654"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_2_2",
+        "mpx_halloween_sub_2_2"
+      ],
+      "path_ids": [
+        "-5315710676586646549",
+        "8804347420143161908"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_12",
+        "mpx_halloween_main_12"
+      ],
+      "path_ids": [
+        "-5009877793838140409",
+        "-3053396743756075964"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_2",
+        "mpx_halloween_sub_1_2"
+      ],
+      "path_ids": [
+        "-4688767672553844276",
+        "-1383732731801323528"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_2_4",
+        "mpx_halloween_sub_2_4"
+      ],
+      "path_ids": [
+        "-4408604033223618626",
+        "-35202811799439817"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_11",
+        "mpx_halloween_main_11"
+      ],
+      "path_ids": [
+        "-2674743754837832068",
+        "-2652575222963826648"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_2_1",
+        "mpx_halloween_sub_2_1"
+      ],
+      "path_ids": [
+        "-2417764378738960701",
+        "1034412648973104765"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_6",
+        "mpx_halloween_sub_1_6"
+      ],
+      "path_ids": [
+        "-2383304417904084512",
+        "8438918713731497963"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_3_2",
+        "mpx_halloween_sub_3_2"
+      ],
+      "path_ids": [
+        "-470036321760832428",
+        "6137340500979305184"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_2_3",
+        "mpx_halloween_sub_2_3"
+      ],
+      "path_ids": [
+        "698877652203472391",
+        "5693743955623221700"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_2_5",
+        "mpx_halloween_sub_2_5"
+      ],
+      "path_ids": [
+        "852309921213306430",
+        "6243500828193260789"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_7",
+        "mpx_halloween_sub_1_7"
+      ],
+      "path_ids": [
+        "3156544527459321306",
+        "8788459150646905382"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_3_4",
+        "mpx_halloween_sub_3_4"
+      ],
+      "path_ids": [
+        "4922179278184301916",
+        "5493469677770770845"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_1_3",
+        "mpx_halloween_sub_1_3"
+      ],
+      "path_ids": [
+        "5373022415479997025",
+        "7684094369862204980"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_3_5",
+        "mpx_halloween_sub_3_5"
+      ],
+      "path_ids": [
+        "6211418991015239850",
+        "8500329542847694118"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_5",
+        "mpx_halloween_main_5"
+      ],
+      "path_ids": [
+        "-8875465408174015242",
+        "6414303859300495866"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_4",
+        "mpx_halloween_main_4"
+      ],
+      "path_ids": [
+        "-8532502785017908839",
+        "7960915062827113019"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_9",
+        "mpx_halloween_main_9"
+      ],
+      "path_ids": [
+        "-6910262530265064489",
+        "1192935440457672176"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_7",
+        "mpx_halloween_main_7"
+      ],
+      "path_ids": [
+        "-6532344249389589090",
+        "7331541386642177788"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_3",
+        "mpx_halloween_main_3"
+      ],
+      "path_ids": [
+        "-2404057560864266447",
+        "6766335575280618205"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_8",
+        "mpx_halloween_main_8"
+      ],
+      "path_ids": [
+        "-2191190218461008250",
+        "9200966916579138034"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_1",
+        "mpx_halloween_main_1"
+      ],
+      "path_ids": [
+        "-1068586272155816445",
+        "1953352221396235312"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_2",
+        "mpx_halloween_main_2"
+      ],
+      "path_ids": [
+        "699977659473553395",
+        "7121160104491148098"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_main_6",
+        "mpx_halloween_main_6"
+      ],
+      "path_ids": [
+        "9106714654105468679",
+        "9221702534727360688"
+      ],
+      "count": 2,
+      "payload_bytes_each": 29584,
+      "redundant_payload_bytes": 29584
+    },
+    {
+      "names": [
+        "mpx_halloween_sub_3_3",
+        "mpx_halloween_sub_3_3"
+      ],
+      "path_ids": [
+        "-7193896198833196246",
+        "9061258198765995929"
+      ],
+      "count": 2,
+      "payload_bytes_each": 28896,
+      "redundant_payload_bytes": 28896
+    },
+    {
+      "names": [
+        "mpx_halloween_main_10",
+        "mpx_halloween_main_10"
+      ],
+      "path_ids": [
+        "2301124199652795071",
+        "7410863812812143768"
+      ],
+      "count": 2,
+      "payload_bytes_each": 28896,
+      "redundant_payload_bytes": 28896
+    },
+    {
+      "names": [
+        "cloud2",
+        "cloud3"
+      ],
+      "path_ids": [
+        "-4755367314331505778",
+        "4830001431049294960"
+      ],
+      "count": 2,
+      "payload_bytes_each": 23392,
+      "redundant_payload_bytes": 23392
+    },
+    {
+      "names": [
+        "kldk_ui_hud_zjm_qipao",
+        "kldk_ui_hud_zjm_qipao"
+      ],
+      "path_ids": [
+        "725680524395101597",
+        "1550686982559936382"
+      ],
+      "count": 2,
+      "payload_bytes_each": 17600,
+      "redundant_payload_bytes": 17600
+    },
+    {
+      "names": [
+        "halloweenmapexplore_board_tile_bg2",
+        "halloweenmapexplore_board_tile_bg2"
+      ],
+      "path_ids": [
+        "-7941165463447761204",
+        "-5428320809704833918"
+      ],
+      "count": 2,
+      "payload_bytes_each": 10000,
+      "redundant_payload_bytes": 10000
+    },
+    {
+      "names": [
+        "halloweenmapexplore_board_tile_bg1",
+        "halloweenmapexplore_board_tile_bg1"
+      ],
+      "path_ids": [
+        "3745793224239546240",
+        "4183676343102539740"
+      ],
+      "count": 2,
+      "payload_bytes_each": 10000,
+      "redundant_payload_bytes": 10000
+    },
+    {
+      "names": [
+        "halloween_mapExplore_paperbox",
+        "halloween_mapExplore_paperbox"
+      ],
+      "path_ids": [
+        "1233673380000917",
+        "8809973663011005488"
+      ],
+      "count": 2,
+      "payload_bytes_each": 10000,
+      "redundant_payload_bytes": 10000
+    },
+    {
+      "names": [
+        "halloween_mapExplore_cobweb",
+        "halloween_mapExplore_cobweb"
+      ],
+      "path_ids": [
+        "-5505809389106869927",
+        "-1577495687621670756"
+      ],
+      "count": 2,
+      "payload_bytes_each": 10000,
+      "redundant_payload_bytes": 10000
+    },
+    {
+      "names": [
+        "main_super_gold_1",
+        "main_dice_1"
+      ],
+      "path_ids": [
+        "8084017251404660961",
+        "-2652545972401206942"
+      ],
+      "count": 2,
+      "payload_bytes_each": 10000,
+      "redundant_payload_bytes": 10000
+    },
+    {
+      "names": [
+        "halloweenMapExplore_extraob_1_inst",
+        "halloweenMapExplore_extraob_1_inst"
+      ],
+      "path_ids": [
+        "98673046613457626",
+        "490470463193781118"
+      ],
+      "count": 2,
+      "payload_bytes_each": 9568,
+      "redundant_payload_bytes": 9568
+    },
+    {
+      "names": [
+        "halloweenMapExplore_extraob_4_inst",
+        "halloweenMapExplore_extraob_4_inst"
+      ],
+      "path_ids": [
+        "-3729962695497618838",
+        "7543969538914240005"
+      ],
+      "count": 2,
+      "payload_bytes_each": 9280,
+      "redundant_payload_bytes": 9280
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_6_tool_b",
+        "halloweenMapExplore_bossob_6_tool_b"
+      ],
+      "path_ids": [
+        "4303457039435210752",
+        "4583758527862649800"
+      ],
+      "count": 2,
+      "payload_bytes_each": 9072,
+      "redundant_payload_bytes": 9072
+    },
+    {
+      "names": [
+        "icon_check",
+        "icon_check"
+      ],
+      "path_ids": [
+        "-6633149658221032942",
+        "-2159042708607181406"
+      ],
+      "count": 2,
+      "payload_bytes_each": 8736,
+      "redundant_payload_bytes": 8736
+    },
+    {
+      "names": [
+        "halloweenMapExplore_extraob_2_inst",
+        "halloweenMapExplore_extraob_2_inst"
+      ],
+      "path_ids": [
+        "-3243296918423181102",
+        "1495177467884976340"
+      ],
+      "count": 2,
+      "payload_bytes_each": 8400,
+      "redundant_payload_bytes": 8400
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_6_tool_a",
+        "halloweenMapExplore_bossob_6_tool_a"
+      ],
+      "path_ids": [
+        "-5692711791035327670",
+        "-3948922843564575027"
+      ],
+      "count": 2,
+      "payload_bytes_each": 8064,
+      "redundant_payload_bytes": 8064
+    },
+    {
+      "names": [
+        "t_Circle01_2469381879439516542",
+        "t_Circle01_2469381879439516542"
+      ],
+      "path_ids": [
+        "-6593272022376685358",
+        "-1031374804072327266"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7744,
+      "redundant_payload_bytes": 7744
+    },
+    {
+      "names": [
+        "t_spot_004_4822053871199373210",
+        "t_spot_004_4822053871199373210"
+      ],
+      "path_ids": [
+        "-3376908396379145450",
+        "607682425905188030"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7744,
+      "redundant_payload_bytes": 7744
+    },
+    {
+      "names": [
+        "bigfoot_mapexplore_endless_2004942639310672325",
+        "bigfoot_mapexplore_endless"
+      ],
+      "path_ids": [
+        "830523519681457912",
+        "1474544746207426958"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7568,
+      "redundant_payload_bytes": 7568
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_5_tool",
+        "halloweenMapExplore_bossob_5_tool"
+      ],
+      "path_ids": [
+        "-6970571135324477798",
+        "2940170591049064536"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7200,
+      "redundant_payload_bytes": 7200
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_7_tool",
+        "halloweenMapExplore_bossob_7_tool"
+      ],
+      "path_ids": [
+        "909155798331530242",
+        "3420165048228502542"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7072,
+      "redundant_payload_bytes": 7072
+    },
+    {
+      "names": [
+        "mapexplore_btn_close",
+        "kldk_art_book_close"
+      ],
+      "path_ids": [
+        "-1913907154982989511",
+        "7902088421447345445"
+      ],
+      "count": 2,
+      "payload_bytes_each": 7056,
+      "redundant_payload_bytes": 7056
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_4_tool",
+        "halloweenMapExplore_bossob_4_tool"
+      ],
+      "path_ids": [
+        "-4739533761339316608",
+        "5246243391368199332"
+      ],
+      "count": 2,
+      "payload_bytes_each": 6992,
+      "redundant_payload_bytes": 6992
+    },
+    {
+      "names": [
+        "random_reward_bg1",
+        "random_reward_bg1"
+      ],
+      "path_ids": [
+        "-3332228327726572584",
+        "5083697693062890490"
+      ],
+      "count": 2,
+      "payload_bytes_each": 6400,
+      "redundant_payload_bytes": 6400
+    },
+    {
+      "names": [
+        "halloweenMapExplore_cl_ob_3_1",
+        "halloweenMapExplore_cl_ob_3_1"
+      ],
+      "path_ids": [
+        "-9096520823985235238",
+        "-2808449204082548535"
+      ],
+      "count": 2,
+      "payload_bytes_each": 6384,
+      "redundant_payload_bytes": 6384
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_1_tool",
+        "halloweenMapExplore_bossob_1_tool"
+      ],
+      "path_ids": [
+        "-2034038895173050728",
+        "6502945393872587244"
+      ],
+      "count": 2,
+      "payload_bytes_each": 6048,
+      "redundant_payload_bytes": 6048
+    },
+    {
+      "names": [
+        "halloweenMapExplore_ob_2_1",
+        "halloweenMapExplore_ob_2_1"
+      ],
+      "path_ids": [
+        "5501977541186471818",
+        "6451964699108823527"
+      ],
+      "count": 2,
+      "payload_bytes_each": 5760,
+      "redundant_payload_bytes": 5760
+    },
+    {
+      "names": [
+        "halloweenMapExplore_bossob_8_tool",
+        "halloweenMapExplore_bossob_8_tool"
+      ],
+      "path_ids": [
+        "-7753866960161727226",
+        "6526498249125567260"
+      ],
+      "count": 2,
+      "payload_bytes_each": 5632,
+      "redundant_payload_bytes": 5632
+    },
+    {
+      "names": [
+        "halloweenMapExplore_extraob_3_inst",
+        "halloweenMapExplore_extraob_3_inst"
+      ],
+      "path_ids": [
+        "-498980894250215869",
+        "580903340274975024"
+      ],
+      "count": 2,
+      "payload_bytes_each": 5168,
+      "redundant_payload_bytes": 5168
+    },
+    {
+      "names": [
+        "ui_secondary_map_help_arrow",
+        "board_help_arrow"
+      ],
+      "path_ids": [
+        "682774934757950461",
+        "-5826437407591433468"
+      ],
+      "count": 2,
+      "payload_bytes_each": 3840,
+      "redundant_payload_bytes": 3840
+    },
+    {
+      "names": [
+        "button_info",
+        "button_info"
+      ],
+      "path_ids": [
+        "-3768877209386224134",
+        "1147337248875720832"
+      ],
+      "count": 2,
+      "payload_bytes_each": 2304,
+      "redundant_payload_bytes": 2304
+    },
+    {
+      "names": [
+        "random_reward_bg2",
+        "random_reward_bg2"
+      ],
+      "path_ids": [
+        "3136938338248575086",
+        "3138162674003448966"
+      ],
+      "count": 2,
+      "payload_bytes_each": 1936,
+      "redundant_payload_bytes": 1936
+    },
+    {
+      "names": [
+        "kldk_ui_manual_rw_jindu",
+        "kldk_ui_manual_rw_jindu"
+      ],
+      "path_ids": [
+        "-2853522171312447602",
+        "2344557681369454940"
+      ],
+      "count": 2,
+      "payload_bytes_each": 1728,
+      "redundant_payload_bytes": 1728
+    }
+  ],
+  "texture_decode_errors": [],
+  "build_target": "Android",
+  "stream_audit": [
+    {
+      "path": "CAB-e4ac248f686234728cc778eb3ff0bac9.resS",
+      "node_bytes": 41520656,
+      "referenced_bytes": 41520640,
+      "gap_bytes": 16,
+      "overlap_bytes": 0
+    },
+    {
+      "path": "CAB-e4ac248f686234728cc778eb3ff0bac9.resource",
+      "node_bytes": 21269184,
+      "referenced_bytes": 21269184,
+      "gap_bytes": 0,
+      "overlap_bytes": 0
+    }
+  ],
+  "texture_scenarios": {
+    "all_texture_payload_bytes": 41520640,
+    "large_2048_count": 2,
+    "large_2048_payload_bytes": 2807136,
+    "top10_payload_bytes": 9761776
+  },
+  "audio_duration_seconds": 173.76497937738895
+}

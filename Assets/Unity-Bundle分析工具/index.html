@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light"><meta name="description" content="在本机解析 Unity AssetBundle，查看资源占比、重复纹理和优化建议，支持筛选和导出。">
+  <title>Unity Bundle 分析 · 包体分析工具</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232563eb'/%3E%3Cpath d='m20 8 11 6v13l-11 6-11-6V14zm0 0v12m-11-6 11 6 11-6m-11 6v13' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./bundle.css">
+  <script defer src="./bundle-core.js"></script><script defer src="./bundle-example.js"></script><script defer src="./bundle-app.js"></script>
+</head>
+<body class="bundle-app">
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 9 5v10l-9 5-9-5V8l9-5Zm0 10 9-5M3 8l9 5m0 0v10"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Zm0 0v6h6M8 13h8m-8 4h6"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3m-5 5 5-5 5 5M4 15v5a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-light" viewBox="0 0 24 24"><path d="M9 18h6m-6 3h6M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2Z"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+  <aside class="sidebar">
+    <a class="brand" href="./index.html"><span class="brand-mark"><svg><use href="#i-box"/></svg></span><span>包体分析<span class="brand-en">UNITY BUNDLE EXPLORER</span></span></a>
+    <div class="nav-label">BUNDLE 工作空间</div>
+    <nav aria-label="分析视图">
+      <button class="nav-item active" data-view="overview" aria-current="page"><svg class="icon"><use href="#i-grid"/></svg>分析概览</button>
+      <button class="nav-item" data-view="resources"><svg class="icon"><use href="#i-file"/></svg>资源明细<span id="nav-count" class="nav-count"></span></button>
+      <button class="nav-item" data-view="duplicates"><svg class="icon"><use href="#i-layers"/></svg>重复纹理<span id="nav-dups" class="nav-count"></span></button>
+      <button class="nav-item" data-view="advice"><svg class="icon"><use href="#i-light"/></svg>优化建议</button>
+    </nav>
+    <div class="sidebar-document"><div class="nav-label">当前 BUNDLE</div><div class="document-name"><svg class="icon"><use href="#i-box"/></svg><span id="current-name">尚未加载</span></div><p id="current-meta"></p></div>
+    <div class="sidebar-bottom"><div class="local-badge"><span></span>本机处理 · 文件不外传</div><p>Bundle 由本机 Python 解析，<br>浏览器负责展示和筛选。</p><div class="sidebar-version">BUNDLE EXPLORER <span>v2.0</span></div></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar"><div class="breadcrumb">包体分析 <svg class="icon"><use href="#i-chevron"/></svg><span>Unity AssetBundle</span></div><div class="service"><span id="service-dot" class="service-dot"></span><span id="service-status">正在连接本机解析服务…</span><button id="service-retry" class="text-button">重新检测</button><button id="exit-tool" class="text-button exit-tool" disabled hidden>退出工具</button></div></header>
+    <main>
+      <section class="page-heading"><div><div class="eyebrow">UNITY ASSETBUNDLE EXPLORER</div><h1 id="view-title">Bundle 分析概览</h1><p>从实际打包数据出发，定位资源体积与优化方向。</p></div><div class="heading-actions"><button id="export-report" class="button secondary"><svg class="icon"><use href="#i-download"/></svg>导出报告</button><button id="import-bundle" class="button primary"><svg class="icon"><use href="#i-upload"/></svg>导入 Bundle</button></div></section>
+      <input id="bundle-file" type="file" hidden><input id="report-file" type="file" accept=".json,application/json" hidden>
+      <section class="bundle-drop" id="bundle-drop" aria-label="拖入 Bundle 文件"><span class="upload-graphic"><svg><use href="#i-upload"/></svg></span><div class="drop-copy"><h2>拖入 Bundle，自动生成分析报告</h2><p>支持无后缀 UnityFS / .bundle / .ab · 单文件上限 256 MiB · 不修改源文件</p></div><div class="bundle-drop-actions"><button id="choose-bundle" class="text-button">选择文件</button><button id="import-report" class="text-button muted">导入历史 JSON</button></div></section>
+      <div class="analysis-progress" id="analysis-progress" role="status" hidden><span class="spinner"></span><div><strong id="progress-title">正在解析 Bundle…</strong><p id="progress-detail">本机解压、读取对象并比对重复纹理。首次运行可能需要安装解析依赖。</p></div><span id="progress-time">0 秒</span></div>
+      <div id="app-error" class="app-error" role="alert" hidden></div>
+      <div id="report-notice" class="report-notice" role="status"></div>
+      <section class="stats-grid" aria-label="Bundle 整体统计">
+        <article class="stat-card"><div class="stat-top"><span>实际文件体积</span><span class="stat-icon blue"><svg class="icon"><use href="#i-box"/></svg></span></div><div class="stat-value" id="metric-disk">—</div><div class="stat-note" id="metric-compression">下载文件口径</div></article>
+        <article class="stat-card"><div class="stat-top"><span>解压后数据</span><span class="stat-icon slate"><svg class="icon"><use href="#i-layers"/></svg></span></div><div class="stat-value" id="metric-logical">—</div><div class="stat-note">资源占比统一以此为分母</div></article>
+        <article class="stat-card"><div class="stat-top"><span>序列化对象</span><span class="stat-icon slate"><svg class="icon"><use href="#i-file"/></svg></span></div><div class="stat-value" id="metric-count">—</div><div class="stat-note" id="metric-types">—</div></article>
+        <article class="stat-card"><div class="stat-top"><span>重复纹理组</span><span class="stat-icon teal"><svg class="icon"><use href="#i-layers"/></svg></span></div><div class="stat-value" id="metric-duplicates">—</div><div class="stat-note" id="metric-redundant">编码字节完全相同</div></article>
+      </section>
+      <nav class="mobile-views" aria-label="移动端分析视图"><button class="active" data-view="overview" aria-current="page">概览</button><button data-view="resources">资源明细</button><button data-view="duplicates">重复纹理</button><button data-view="advice">优化建议</button></nav>
+      <section id="view-overview" class="view-section">
+        <div class="overview-grid"><section class="panel composition"><div class="panel-heading"><h2>解压后资源类型占比</h2><span>点击类型筛选明细</span></div><div class="chart-axis"><span>资源类型</span><span>大小（MiB）/ 占全部解压数据</span></div><div id="type-chart" class="type-chart"></div><p class="panel-caption" id="chart-source"></p></section><section class="panel dominant-panel"><div class="panel-heading"><h2>主要体积来源</h2><span>静态解析</span></div><div id="dominant-insight"></div><div class="accounting-note"><strong>先确认统计口径</strong><p>资源占比不等于压缩后的下载占比，也不等于运行时内存。多个资源共享压缩块时，无法按对象精确分摊下载体积。</p></div></section></div>
+        <section class="panel top-resources"><div class="panel-heading"><h2>最大的资源</h2><button class="text-button" data-view="resources">查看全部明细 →</button></div><div id="top-resources"></div></section>
+        <div class="section-heading"><h2>建议优先处理</h2><button class="text-button" data-view="advice">全部建议 →</button></div><div id="quick-advice" class="quick-advice"></div>
+        <details class="metadata-panel"><summary>解析信息、外部依赖与验证范围</summary><div id="report-metadata"></div></details>
+      </section>
+      <section id="view-resources" class="view-section" hidden>
+        <section class="filter-panel"><div class="section-heading"><h2>筛选资源</h2><button id="reset-bundle-filters" class="text-button muted">重置筛选</button></div><div class="bundle-filters"><div class="field bundle-query"><label for="resource-query">名称 / 源路径 / 对象 ID</label><div class="search-control"><svg class="icon"><use href="#i-search"/></svg><input id="resource-query" type="search" placeholder="输入关键词，多个关键词用逗号分隔" autocomplete="off"><kbd>/</kbd></div></div><div class="field"><label for="resource-type">资源类型</label><select id="resource-type"><option value="">全部类型</option></select></div><div class="field"><label for="resource-format">编码格式</label><select id="resource-format"><option value="">全部格式</option></select></div><div class="field"><label for="resource-min">体积范围（KiB）</label><div class="range-control"><input id="resource-min" type="number" min="0" step="any" placeholder="最小" aria-label="最小资源体积 KiB"><span>—</span><input id="resource-max" type="number" min="0" step="any" placeholder="最大" aria-label="最大资源体积 KiB"></div></div><label class="checkbox-field duplicate-check"><input id="duplicates-only" type="checkbox">仅重复纹理</label></div><p id="bundle-filter-error" class="filter-error" role="alert" hidden></p></section>
+        <section class="results-panel"><div class="results-toolbar"><div class="results-title"><h2>资源明细</h2><span id="filtered-count" class="count-badge"></span><span id="filtered-bytes" class="results-description"></span></div><div class="table-options"><select id="resource-sort" aria-label="资源排序"><option value="bytes-desc">体积从大到小</option><option value="bytes-asc">体积从小到大</option><option value="name-asc">名称 A → Z</option><option value="type-asc">按资源类型</option></select><button id="export-resources" class="button secondary small">导出筛选 CSV</button></div></div><div class="table-scroll bundle-table-scroll"><table class="bundle-table"><thead><tr><th scope="col">资源名称 / 源路径</th><th scope="col">类型</th><th scope="col">尺寸 / 时长</th><th scope="col">编码格式</th><th scope="col"><button id="sort-bytes">解压大小 ↓</button></th><th scope="col">占全部</th></tr></thead><tbody id="bundle-rows"></tbody></table></div><div class="empty-state" id="resource-empty" hidden><h3>没有符合条件的资源</h3><p>请调整关键词、体积范围或资源类型。</p></div><div class="table-footer"><span id="bundle-page-summary"></span><div class="pagination"><label for="bundle-page-size">每页</label><select id="bundle-page-size"><option value="25">25 条</option><option value="50" selected>50 条</option><option value="100">100 条</option></select><button id="bundle-prev" class="icon-button" aria-label="上一页">‹</button><span id="bundle-page-number"></span><button id="bundle-next" class="icon-button" aria-label="下一页">›</button></div></div></section>
+      </section>
+      <section id="view-duplicates" class="view-section" hidden><div class="section-heading"><div><h2>编码内容完全相同的纹理</h2><p class="section-description" id="duplicate-summary"></p></div><button id="filter-all-duplicates" class="button secondary small">在明细中查看</button></div><div class="method-note">按尺寸、编码格式、Mip 数和编码字节内容比对。替换前仍需核对 Sprite 的边框、Pivot、色彩空间、采样设置和引用关系。</div><div id="duplicate-list"></div></section>
+      <section id="view-advice" class="view-section" hidden><div class="section-heading"><div><h2>基于当前 Bundle 的原因与建议</h2><p class="section-description">结论来自静态数据；画质、听感、真实使用情况与实际减包效果需回源工程验证。</p></div></div><div id="all-advice"></div><div class="method-note">建议在同平台、同压缩模式下重新打包对比。各项预算可能重叠，不能相加；拆包改变下载时机，不自动降低总下载量。</div></section>
+      <footer class="page-footer"><span><svg class="icon"><use href="#i-shield"/></svg>仅本机解析，不修改 Bundle</span><span>1 MiB = 1,048,576 B · 支持拖入新文件或导入历史报告</span></footer>
+    </main>
+  </div>
+  <dialog id="bundle-detail"><div class="dialog-content"><div class="dialog-heading"><h2>资源详情</h2><button id="close-bundle-detail" class="icon-button" aria-label="关闭详情"><svg class="icon"><use href="#i-close"/></svg></button></div><div id="bundle-detail-content"></div><div class="dialog-actions"><button id="copy-resource" class="button secondary">复制详情 JSON</button><button id="detail-show-duplicates" class="button primary" hidden>查看重复组</button></div></div></dialog>
+  <dialog id="export-dialog"><div class="dialog-content"><div class="dialog-heading"><h2>导出当前分析</h2><button id="close-export" class="icon-button" aria-label="关闭导出"><svg class="icon"><use href="#i-close"/></svg></button></div><p>完整报告与 JSON 包含全部资源，不受当前筛选或分页影响。</p><div class="export-options"><button class="export-option" id="download-md"><strong>中文分析报告</strong><span>Markdown · 占比、原因、建议与重复清单</span></button><button class="export-option" id="download-json"><strong>完整分析数据</strong><span>JSON · 可再次拖入本工具离线查看</span></button><button class="export-option" id="download-all-csv"><strong>全部资源明细</strong><span>CSV · Excel 兼容，含字节数与源路径</span></button></div></div></dialog>
+  <div id="drop-overlay" hidden><svg class="icon"><use href="#i-upload"/></svg><h2>释放文件，开始分析</h2><p>Unity Bundle 或本工具导出的 JSON 报告</p></div>
+  <dialog id="exit-dialog"><div class="dialog-content"><div class="dialog-heading"><h2>退出本页的本机解析功能？</h2></div><p>退出后，当前报告仍可筛选和导出，但本页不再占用服务。请在关闭网页前导出需要保留的完整 JSON。</p><p>其他工具标签页仍在使用时，服务会保留；最后一个页面退出且任务清理完成后，服务会停止并释放端口。也可直接关闭所有工具标签页，约 8 秒后自动退出。</p><div class="dialog-actions"><button id="cancel-exit" class="button secondary">继续使用</button><button id="confirm-exit" class="button primary">退出本页解析功能</button></div></div></dialog>
+  <div id="bundle-toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

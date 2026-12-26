@@ -1,0 +1,12 @@
+{
+  "name": "unity-bundle-analyzer",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Independent local UnityFS Bundle inspection dashboard and Python analysis service.",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test bundle-core.test.cjs bundle-api.test.cjs startup.test.cjs session-lifecycle.test.cjs",
+    "test:browser": "node --test bundle-browser.test.cjs session-browser.test.cjs"
+  },
+  "devDependencies": { "playwright": "^1.66.1" }
+}
